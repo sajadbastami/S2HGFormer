@@ -1,0 +1,7 @@
+﻿# Tested with Python 3.11.9, PyTorch 2.11.0 (CUDA 12.8), PyTorch Geometric 2.8.1
+torch>=2.1.0
+torch-geometric>=2.5.0
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
