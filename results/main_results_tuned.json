@@ -1,0 +1,7525 @@
+{
+  "hardware": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_mb": 6143.5,
+    "pytorch_version": "2.11.0+cu128",
+    "protocol": "Fair Validation-Only Coordinate Search (lr x dropout x hidden_dim) + 5-Seed Test"
+  },
+  "Yelp": {
+    "dataset_stats": {
+      "num_targets": 4958,
+      "num_nodes": 51887,
+      "num_edges": 1406118,
+      "num_classes": 8,
+      "raw_num_classes": 16,
+      "multi_label_ratio": 46.31,
+      "avg_labels_per_node": 1.87,
+      "type_counts": {
+        "Business": 4958,
+        "User": 46929
+      },
+      "metapath_names": [
+        "B-U-B",
+        "B-U"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 34.089,
+        "stage1_peak_ram_mb": 429.04,
+        "stage2_time_sec": 3.691,
+        "stage2_peak_ram_mb": 243.1
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 53.875,
+      "runs": [
+        {
+          "micro_f1": 53.94,
+          "macro_f1": 10.78,
+          "subset_acc": 33.69,
+          "hamming_loss": 0.1619,
+          "macro_auc": 50.68,
+          "map": 25.19,
+          "threshold": 0.67,
+          "train_time_sec": 4.87,
+          "peak_mem_mb": 515.21
+        },
+        {
+          "micro_f1": 53.39,
+          "macro_f1": 20.32,
+          "subset_acc": 27.38,
+          "hamming_loss": 0.194,
+          "macro_auc": 59.69,
+          "map": 29.34,
+          "threshold": 0.27,
+          "train_time_sec": 14.09,
+          "peak_mem_mb": 516.38
+        },
+        {
+          "micro_f1": 52.72,
+          "macro_f1": 11.89,
+          "subset_acc": 31.68,
+          "hamming_loss": 0.1706,
+          "macro_auc": 58.64,
+          "map": 28.92,
+          "threshold": 0.39,
+          "train_time_sec": 14.03,
+          "peak_mem_mb": 516.38
+        },
+        {
+          "micro_f1": 52.46,
+          "macro_f1": 10.95,
+          "subset_acc": 30.34,
+          "hamming_loss": 0.1763,
+          "macro_auc": 49.73,
+          "map": 26.46,
+          "threshold": 0.67,
+          "train_time_sec": 4.92,
+          "peak_mem_mb": 516.38
+        },
+        {
+          "micro_f1": 51.42,
+          "macro_f1": 10.66,
+          "subset_acc": 30.6,
+          "hamming_loss": 0.1757,
+          "macro_auc": 52.72,
+          "map": 26.92,
+          "threshold": 0.43,
+          "train_time_sec": 3.47,
+          "peak_mem_mb": 516.38
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 52.79,
+          "std": 0.96,
+          "values": [
+            53.94,
+            53.39,
+            52.72,
+            52.46,
+            51.42
+          ]
+        },
+        "macro_f1": {
+          "mean": 12.92,
+          "std": 4.17,
+          "values": [
+            10.78,
+            20.32,
+            11.89,
+            10.95,
+            10.66
+          ]
+        },
+        "subset_acc": {
+          "mean": 30.74,
+          "std": 2.29,
+          "values": [
+            33.69,
+            27.38,
+            31.68,
+            30.34,
+            30.6
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1757,
+          "std": 0.0117,
+          "values": [
+            0.1619,
+            0.194,
+            0.1706,
+            0.1763,
+            0.1757
+          ]
+        },
+        "macro_auc": {
+          "mean": 54.29,
+          "std": 4.59,
+          "values": [
+            50.68,
+            59.69,
+            58.64,
+            49.73,
+            52.72
+          ]
+        },
+        "map": {
+          "mean": 27.37,
+          "std": 1.74,
+          "values": [
+            25.19,
+            29.34,
+            28.92,
+            26.46,
+            26.92
+          ]
+        }
+      },
+      "avg_train_time_sec": 8.28,
+      "avg_peak_mem_mb": 516.15
+    },
+    "GAT": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 53.17,
+      "runs": [
+        {
+          "micro_f1": 53.94,
+          "macro_f1": 10.78,
+          "subset_acc": 33.69,
+          "hamming_loss": 0.1619,
+          "macro_auc": 52.43,
+          "map": 24.15,
+          "threshold": 0.29,
+          "train_time_sec": 16.58,
+          "peak_mem_mb": 542.41
+        },
+        {
+          "micro_f1": 53.56,
+          "macro_f1": 10.89,
+          "subset_acc": 34.09,
+          "hamming_loss": 0.1673,
+          "macro_auc": 51.72,
+          "map": 24.36,
+          "threshold": 0.29,
+          "train_time_sec": 17.19,
+          "peak_mem_mb": 543.4
+        },
+        {
+          "micro_f1": 52.81,
+          "macro_f1": 10.76,
+          "subset_acc": 32.35,
+          "hamming_loss": 0.1688,
+          "macro_auc": 49.46,
+          "map": 22.87,
+          "threshold": 0.29,
+          "train_time_sec": 13.66,
+          "peak_mem_mb": 543.4
+        },
+        {
+          "micro_f1": 51.83,
+          "macro_f1": 12.14,
+          "subset_acc": 29.4,
+          "hamming_loss": 0.1831,
+          "macro_auc": 47.6,
+          "map": 23.75,
+          "threshold": 0.33,
+          "train_time_sec": 5.23,
+          "peak_mem_mb": 543.4
+        },
+        {
+          "micro_f1": 51.42,
+          "macro_f1": 10.66,
+          "subset_acc": 30.6,
+          "hamming_loss": 0.1757,
+          "macro_auc": 51.71,
+          "map": 25.21,
+          "threshold": 0.27,
+          "train_time_sec": 12.42,
+          "peak_mem_mb": 543.4
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 52.71,
+          "std": 1.08,
+          "values": [
+            53.94,
+            53.56,
+            52.81,
+            51.83,
+            51.42
+          ]
+        },
+        "macro_f1": {
+          "mean": 11.05,
+          "std": 0.62,
+          "values": [
+            10.78,
+            10.89,
+            10.76,
+            12.14,
+            10.66
+          ]
+        },
+        "subset_acc": {
+          "mean": 32.03,
+          "std": 2.0,
+          "values": [
+            33.69,
+            34.09,
+            32.35,
+            29.4,
+            30.6
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1714,
+          "std": 0.0082,
+          "values": [
+            0.1619,
+            0.1673,
+            0.1688,
+            0.1831,
+            0.1757
+          ]
+        },
+        "macro_auc": {
+          "mean": 50.58,
+          "std": 2.01,
+          "values": [
+            52.43,
+            51.72,
+            49.46,
+            47.6,
+            51.71
+          ]
+        },
+        "map": {
+          "mean": 24.07,
+          "std": 0.86,
+          "values": [
+            24.15,
+            24.36,
+            22.87,
+            23.75,
+            25.21
+          ]
+        }
+      },
+      "avg_train_time_sec": 13.02,
+      "avg_peak_mem_mb": 543.2
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 55.115,
+      "runs": [
+        {
+          "micro_f1": 54.66,
+          "macro_f1": 21.66,
+          "subset_acc": 23.89,
+          "hamming_loss": 0.1862,
+          "macro_auc": 64.73,
+          "map": 31.56,
+          "threshold": 0.27,
+          "train_time_sec": 15.53,
+          "peak_mem_mb": 566.31
+        },
+        {
+          "micro_f1": 54.71,
+          "macro_f1": 17.07,
+          "subset_acc": 32.48,
+          "hamming_loss": 0.1716,
+          "macro_auc": 63.69,
+          "map": 32.18,
+          "threshold": 0.29,
+          "train_time_sec": 11.66,
+          "peak_mem_mb": 567.15
+        },
+        {
+          "micro_f1": 53.67,
+          "macro_f1": 20.53,
+          "subset_acc": 25.23,
+          "hamming_loss": 0.193,
+          "macro_auc": 63.54,
+          "map": 31.87,
+          "threshold": 0.25,
+          "train_time_sec": 8.82,
+          "peak_mem_mb": 567.15
+        },
+        {
+          "micro_f1": 54.1,
+          "macro_f1": 24.46,
+          "subset_acc": 22.82,
+          "hamming_loss": 0.2096,
+          "macro_auc": 66.68,
+          "map": 35.62,
+          "threshold": 0.23,
+          "train_time_sec": 11.58,
+          "peak_mem_mb": 567.15
+        },
+        {
+          "micro_f1": 51.71,
+          "macro_f1": 13.73,
+          "subset_acc": 29.53,
+          "hamming_loss": 0.1802,
+          "macro_auc": 62.71,
+          "map": 31.78,
+          "threshold": 0.31,
+          "train_time_sec": 15.44,
+          "peak_mem_mb": 567.15
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 53.77,
+          "std": 1.23,
+          "values": [
+            54.66,
+            54.71,
+            53.67,
+            54.1,
+            51.71
+          ]
+        },
+        "macro_f1": {
+          "mean": 19.49,
+          "std": 4.17,
+          "values": [
+            21.66,
+            17.07,
+            20.53,
+            24.46,
+            13.73
+          ]
+        },
+        "subset_acc": {
+          "mean": 26.79,
+          "std": 4.08,
+          "values": [
+            23.89,
+            32.48,
+            25.23,
+            22.82,
+            29.53
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1881,
+          "std": 0.0144,
+          "values": [
+            0.1862,
+            0.1716,
+            0.193,
+            0.2096,
+            0.1802
+          ]
+        },
+        "macro_auc": {
+          "mean": 64.27,
+          "std": 1.53,
+          "values": [
+            64.73,
+            63.69,
+            63.54,
+            66.68,
+            62.71
+          ]
+        },
+        "map": {
+          "mean": 32.6,
+          "std": 1.7,
+          "values": [
+            31.56,
+            32.18,
+            31.87,
+            35.62,
+            31.78
+          ]
+        }
+      },
+      "avg_train_time_sec": 12.61,
+      "avg_peak_mem_mb": 566.98
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 53.265,
+      "runs": [
+        {
+          "micro_f1": 53.67,
+          "macro_f1": 11.19,
+          "subset_acc": 33.42,
+          "hamming_loss": 0.1643,
+          "macro_auc": 50.19,
+          "map": 23.06,
+          "threshold": 0.29,
+          "train_time_sec": 6.42,
+          "peak_mem_mb": 428.29
+        },
+        {
+          "micro_f1": 53.56,
+          "macro_f1": 11.42,
+          "subset_acc": 34.09,
+          "hamming_loss": 0.1685,
+          "macro_auc": 49.47,
+          "map": 23.63,
+          "threshold": 0.23,
+          "train_time_sec": 8.54,
+          "peak_mem_mb": 428.29
+        },
+        {
+          "micro_f1": 52.79,
+          "macro_f1": 10.76,
+          "subset_acc": 32.21,
+          "hamming_loss": 0.169,
+          "macro_auc": 53.28,
+          "map": 25.37,
+          "threshold": 0.47,
+          "train_time_sec": 6.39,
+          "peak_mem_mb": 428.29
+        },
+        {
+          "micro_f1": 52.42,
+          "macro_f1": 16.15,
+          "subset_acc": 23.62,
+          "hamming_loss": 0.2065,
+          "macro_auc": 50.58,
+          "map": 25.51,
+          "threshold": 0.21,
+          "train_time_sec": 7.48,
+          "peak_mem_mb": 428.29
+        },
+        {
+          "micro_f1": 50.82,
+          "macro_f1": 11.52,
+          "subset_acc": 28.99,
+          "hamming_loss": 0.1819,
+          "macro_auc": 49.81,
+          "map": 24.2,
+          "threshold": 0.21,
+          "train_time_sec": 7.96,
+          "peak_mem_mb": 428.29
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 52.65,
+          "std": 1.15,
+          "values": [
+            53.67,
+            53.56,
+            52.79,
+            52.42,
+            50.82
+          ]
+        },
+        "macro_f1": {
+          "mean": 12.21,
+          "std": 2.22,
+          "values": [
+            11.19,
+            11.42,
+            10.76,
+            16.15,
+            11.52
+          ]
+        },
+        "subset_acc": {
+          "mean": 30.47,
+          "std": 4.3,
+          "values": [
+            33.42,
+            34.09,
+            32.21,
+            23.62,
+            28.99
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.178,
+          "std": 0.0172,
+          "values": [
+            0.1643,
+            0.1685,
+            0.169,
+            0.2065,
+            0.1819
+          ]
+        },
+        "macro_auc": {
+          "mean": 50.67,
+          "std": 1.52,
+          "values": [
+            50.19,
+            49.47,
+            53.28,
+            50.58,
+            49.81
+          ]
+        },
+        "map": {
+          "mean": 24.35,
+          "std": 1.07,
+          "values": [
+            23.06,
+            23.63,
+            25.37,
+            25.51,
+            24.2
+          ]
+        }
+      },
+      "avg_train_time_sec": 7.36,
+      "avg_peak_mem_mb": 428.29
+    },
+    "Simple-HGN": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "HGT": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 55.01,
+      "runs": [
+        {
+          "micro_f1": 55.27,
+          "macro_f1": 19.79,
+          "subset_acc": 27.92,
+          "hamming_loss": 0.1752,
+          "macro_auc": 65.55,
+          "map": 32.18,
+          "threshold": 0.25,
+          "train_time_sec": 2.57,
+          "peak_mem_mb": 459.75
+        },
+        {
+          "micro_f1": 54.62,
+          "macro_f1": 26.76,
+          "subset_acc": 27.11,
+          "hamming_loss": 0.1988,
+          "macro_auc": 63.83,
+          "map": 32.41,
+          "threshold": 0.27,
+          "train_time_sec": 2.88,
+          "peak_mem_mb": 459.75
+        },
+        {
+          "micro_f1": 53.65,
+          "macro_f1": 16.3,
+          "subset_acc": 30.07,
+          "hamming_loss": 0.1745,
+          "macro_auc": 63.98,
+          "map": 31.82,
+          "threshold": 0.41,
+          "train_time_sec": 2.6,
+          "peak_mem_mb": 459.75
+        },
+        {
+          "micro_f1": 54.82,
+          "macro_f1": 23.88,
+          "subset_acc": 26.17,
+          "hamming_loss": 0.1958,
+          "macro_auc": 66.87,
+          "map": 35.47,
+          "threshold": 0.25,
+          "train_time_sec": 2.96,
+          "peak_mem_mb": 459.75
+        },
+        {
+          "micro_f1": 52.41,
+          "macro_f1": 19.19,
+          "subset_acc": 24.16,
+          "hamming_loss": 0.1941,
+          "macro_auc": 63.13,
+          "map": 32.0,
+          "threshold": 0.29,
+          "train_time_sec": 2.63,
+          "peak_mem_mb": 459.75
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 54.15,
+          "std": 1.14,
+          "values": [
+            55.27,
+            54.62,
+            53.65,
+            54.82,
+            52.41
+          ]
+        },
+        "macro_f1": {
+          "mean": 21.18,
+          "std": 4.13,
+          "values": [
+            19.79,
+            26.76,
+            16.3,
+            23.88,
+            19.19
+          ]
+        },
+        "subset_acc": {
+          "mean": 27.09,
+          "std": 2.18,
+          "values": [
+            27.92,
+            27.11,
+            30.07,
+            26.17,
+            24.16
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1877,
+          "std": 0.0118,
+          "values": [
+            0.1752,
+            0.1988,
+            0.1745,
+            0.1958,
+            0.1941
+          ]
+        },
+        "macro_auc": {
+          "mean": 64.67,
+          "std": 1.51,
+          "values": [
+            65.55,
+            63.83,
+            63.98,
+            66.87,
+            63.13
+          ]
+        },
+        "map": {
+          "mean": 32.78,
+          "std": 1.52,
+          "values": [
+            32.18,
+            32.41,
+            31.82,
+            35.47,
+            32.0
+          ]
+        }
+      },
+      "avg_train_time_sec": 2.73,
+      "avg_peak_mem_mb": 459.75
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 54.78,
+      "runs": [
+        {
+          "micro_f1": 54.02,
+          "macro_f1": 24.65,
+          "subset_acc": 20.81,
+          "hamming_loss": 0.2099,
+          "macro_auc": 63.5,
+          "map": 30.66,
+          "threshold": 0.17,
+          "train_time_sec": 4.58,
+          "peak_mem_mb": 595.91
+        },
+        {
+          "micro_f1": 53.67,
+          "macro_f1": 15.08,
+          "subset_acc": 31.81,
+          "hamming_loss": 0.1747,
+          "macro_auc": 61.04,
+          "map": 30.4,
+          "threshold": 0.31,
+          "train_time_sec": 7.13,
+          "peak_mem_mb": 595.91
+        },
+        {
+          "micro_f1": 53.41,
+          "macro_f1": 18.23,
+          "subset_acc": 28.99,
+          "hamming_loss": 0.1797,
+          "macro_auc": 62.9,
+          "map": 31.1,
+          "threshold": 0.31,
+          "train_time_sec": 8.1,
+          "peak_mem_mb": 595.91
+        },
+        {
+          "micro_f1": 52.71,
+          "macro_f1": 14.17,
+          "subset_acc": 26.71,
+          "hamming_loss": 0.1876,
+          "macro_auc": 66.15,
+          "map": 35.05,
+          "threshold": 0.19,
+          "train_time_sec": 4.05,
+          "peak_mem_mb": 595.91
+        },
+        {
+          "micro_f1": 51.32,
+          "macro_f1": 10.94,
+          "subset_acc": 30.2,
+          "hamming_loss": 0.177,
+          "macro_auc": 61.71,
+          "map": 30.87,
+          "threshold": 0.21,
+          "train_time_sec": 4.05,
+          "peak_mem_mb": 595.91
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 53.03,
+          "std": 1.07,
+          "values": [
+            54.02,
+            53.67,
+            53.41,
+            52.71,
+            51.32
+          ]
+        },
+        "macro_f1": {
+          "mean": 16.61,
+          "std": 5.19,
+          "values": [
+            24.65,
+            15.08,
+            18.23,
+            14.17,
+            10.94
+          ]
+        },
+        "subset_acc": {
+          "mean": 27.7,
+          "std": 4.28,
+          "values": [
+            20.81,
+            31.81,
+            28.99,
+            26.71,
+            30.2
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1858,
+          "std": 0.0143,
+          "values": [
+            0.2099,
+            0.1747,
+            0.1797,
+            0.1876,
+            0.177
+          ]
+        },
+        "macro_auc": {
+          "mean": 63.06,
+          "std": 1.98,
+          "values": [
+            63.5,
+            61.04,
+            62.9,
+            66.15,
+            61.71
+          ]
+        },
+        "map": {
+          "mean": 31.62,
+          "std": 1.94,
+          "values": [
+            30.66,
+            30.4,
+            31.1,
+            35.05,
+            30.87
+          ]
+        }
+      },
+      "avg_train_time_sec": 5.58,
+      "avg_peak_mem_mb": 595.91
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 55.38,
+      "runs": [
+        {
+          "micro_f1": 55.23,
+          "macro_f1": 21.41,
+          "subset_acc": 27.52,
+          "hamming_loss": 0.1831,
+          "macro_auc": 64.36,
+          "map": 32.26,
+          "threshold": 0.29,
+          "train_time_sec": 97.79,
+          "peak_mem_mb": 482.93
+        },
+        {
+          "micro_f1": 54.67,
+          "macro_f1": 21.89,
+          "subset_acc": 28.19,
+          "hamming_loss": 0.1928,
+          "macro_auc": 64.85,
+          "map": 32.75,
+          "threshold": 0.29,
+          "train_time_sec": 41.87,
+          "peak_mem_mb": 482.93
+        },
+        {
+          "micro_f1": 53.63,
+          "macro_f1": 16.85,
+          "subset_acc": 30.2,
+          "hamming_loss": 0.1758,
+          "macro_auc": 65.2,
+          "map": 32.3,
+          "threshold": 0.29,
+          "train_time_sec": 113.08,
+          "peak_mem_mb": 482.93
+        },
+        {
+          "micro_f1": 54.64,
+          "macro_f1": 27.71,
+          "subset_acc": 23.62,
+          "hamming_loss": 0.2092,
+          "macro_auc": 66.28,
+          "map": 34.88,
+          "threshold": 0.25,
+          "train_time_sec": 71.71,
+          "peak_mem_mb": 482.93
+        },
+        {
+          "micro_f1": 52.93,
+          "macro_f1": 20.69,
+          "subset_acc": 25.23,
+          "hamming_loss": 0.1943,
+          "macro_auc": 63.81,
+          "map": 32.59,
+          "threshold": 0.31,
+          "train_time_sec": 32.27,
+          "peak_mem_mb": 482.93
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 54.22,
+          "std": 0.92,
+          "values": [
+            55.23,
+            54.67,
+            53.63,
+            54.64,
+            52.93
+          ]
+        },
+        "macro_f1": {
+          "mean": 21.71,
+          "std": 3.9,
+          "values": [
+            21.41,
+            21.89,
+            16.85,
+            27.71,
+            20.69
+          ]
+        },
+        "subset_acc": {
+          "mean": 26.95,
+          "std": 2.57,
+          "values": [
+            27.52,
+            28.19,
+            30.2,
+            23.62,
+            25.23
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.191,
+          "std": 0.0126,
+          "values": [
+            0.1831,
+            0.1928,
+            0.1758,
+            0.2092,
+            0.1943
+          ]
+        },
+        "macro_auc": {
+          "mean": 64.9,
+          "std": 0.93,
+          "values": [
+            64.36,
+            64.85,
+            65.2,
+            66.28,
+            63.81
+          ]
+        },
+        "map": {
+          "mean": 32.96,
+          "std": 1.09,
+          "values": [
+            32.26,
+            32.75,
+            32.3,
+            34.88,
+            32.59
+          ]
+        }
+      },
+      "avg_train_time_sec": 71.34,
+      "avg_peak_mem_mb": 482.93
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "HINormer",
+      "gain_micro_f1": 0.07,
+      "t_stat": 0.5524,
+      "p_value": 0.6100979548712934
+    }
+  },
+  "Amazon": {
+    "dataset_stats": {
+      "num_targets": 2753,
+      "num_nodes": 9257,
+      "num_edges": 405948,
+      "num_classes": 4,
+      "raw_num_classes": 22,
+      "multi_label_ratio": 98.87,
+      "avg_labels_per_node": 1.99,
+      "type_counts": {
+        "Item": 2753,
+        "User": 6170,
+        "Brand": 334
+      },
+      "metapath_names": [
+        "I-U-I",
+        "I-B-I",
+        "I-I"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 4.449,
+        "stage1_peak_ram_mb": 80.32,
+        "stage2_time_sec": 2.189,
+        "stage2_peak_ram_mb": 98.68
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 98.085,
+      "runs": [
+        {
+          "micro_f1": 96.61,
+          "macro_f1": 69.97,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.0338,
+          "macro_auc": 91.69,
+          "map": 76.4,
+          "threshold": 0.41,
+          "train_time_sec": 3.55,
+          "peak_mem_mb": 121.25
+        },
+        {
+          "micro_f1": 97.47,
+          "macro_f1": 71.57,
+          "subset_acc": 94.44,
+          "hamming_loss": 0.0254,
+          "macro_auc": 88.86,
+          "map": 76.13,
+          "threshold": 0.35,
+          "train_time_sec": 3.52,
+          "peak_mem_mb": 121.25
+        },
+        {
+          "micro_f1": 97.5,
+          "macro_f1": 71.14,
+          "subset_acc": 93.96,
+          "hamming_loss": 0.0248,
+          "macro_auc": 97.67,
+          "map": 77.38,
+          "threshold": 0.65,
+          "train_time_sec": 3.24,
+          "peak_mem_mb": 121.25
+        },
+        {
+          "micro_f1": 97.04,
+          "macro_f1": 70.31,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0296,
+          "macro_auc": 89.21,
+          "map": 74.74,
+          "threshold": 0.41,
+          "train_time_sec": 2.36,
+          "peak_mem_mb": 121.25
+        },
+        {
+          "micro_f1": 96.74,
+          "macro_f1": 70.04,
+          "subset_acc": 93.24,
+          "hamming_loss": 0.0326,
+          "macro_auc": 93.88,
+          "map": 81.25,
+          "threshold": 0.27,
+          "train_time_sec": 3.52,
+          "peak_mem_mb": 121.25
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 97.07,
+          "std": 0.41,
+          "values": [
+            96.61,
+            97.47,
+            97.5,
+            97.04,
+            96.74
+          ]
+        },
+        "macro_f1": {
+          "mean": 70.61,
+          "std": 0.71,
+          "values": [
+            69.97,
+            71.57,
+            71.14,
+            70.31,
+            70.04
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.91,
+          "std": 0.46,
+          "values": [
+            93.72,
+            94.44,
+            93.96,
+            94.2,
+            93.24
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0292,
+          "std": 0.0041,
+          "values": [
+            0.0338,
+            0.0254,
+            0.0248,
+            0.0296,
+            0.0326
+          ]
+        },
+        "macro_auc": {
+          "mean": 92.26,
+          "std": 3.64,
+          "values": [
+            91.69,
+            88.86,
+            97.67,
+            89.21,
+            93.88
+          ]
+        },
+        "map": {
+          "mean": 77.18,
+          "std": 2.46,
+          "values": [
+            76.4,
+            76.13,
+            77.38,
+            74.74,
+            81.25
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.24,
+      "avg_peak_mem_mb": 121.25
+    },
+    "GAT": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 98.085,
+      "runs": [
+        {
+          "micro_f1": 96.18,
+          "macro_f1": 69.03,
+          "subset_acc": 93.24,
+          "hamming_loss": 0.038,
+          "macro_auc": 87.64,
+          "map": 77.18,
+          "threshold": 0.43,
+          "train_time_sec": 21.57,
+          "peak_mem_mb": 551.18
+        },
+        {
+          "micro_f1": 98.01,
+          "macro_f1": 72.81,
+          "subset_acc": 95.89,
+          "hamming_loss": 0.0199,
+          "macro_auc": 81.91,
+          "map": 74.31,
+          "threshold": 0.35,
+          "train_time_sec": 21.38,
+          "peak_mem_mb": 551.18
+        },
+        {
+          "micro_f1": 97.52,
+          "macro_f1": 70.93,
+          "subset_acc": 95.17,
+          "hamming_loss": 0.0248,
+          "macro_auc": 93.46,
+          "map": 74.36,
+          "threshold": 0.37,
+          "train_time_sec": 21.65,
+          "peak_mem_mb": 551.18
+        },
+        {
+          "micro_f1": 96.91,
+          "macro_f1": 69.87,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0308,
+          "macro_auc": 84.83,
+          "map": 72.93,
+          "threshold": 0.45,
+          "train_time_sec": 12.59,
+          "peak_mem_mb": 551.18
+        },
+        {
+          "micro_f1": 96.84,
+          "macro_f1": 69.76,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.0314,
+          "macro_auc": 89.69,
+          "map": 72.55,
+          "threshold": 0.49,
+          "train_time_sec": 13.55,
+          "peak_mem_mb": 551.18
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 97.09,
+          "std": 0.7,
+          "values": [
+            96.18,
+            98.01,
+            97.52,
+            96.91,
+            96.84
+          ]
+        },
+        "macro_f1": {
+          "mean": 70.48,
+          "std": 1.47,
+          "values": [
+            69.03,
+            72.81,
+            70.93,
+            69.87,
+            69.76
+          ]
+        },
+        "subset_acc": {
+          "mean": 94.44,
+          "std": 1.08,
+          "values": [
+            93.24,
+            95.89,
+            95.17,
+            94.2,
+            93.72
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.029,
+          "std": 0.0069,
+          "values": [
+            0.038,
+            0.0199,
+            0.0248,
+            0.0308,
+            0.0314
+          ]
+        },
+        "macro_auc": {
+          "mean": 87.51,
+          "std": 4.44,
+          "values": [
+            87.64,
+            81.91,
+            93.46,
+            84.83,
+            89.69
+          ]
+        },
+        "map": {
+          "mean": 74.27,
+          "std": 1.82,
+          "values": [
+            77.18,
+            74.31,
+            74.36,
+            72.93,
+            72.55
+          ]
+        }
+      },
+      "avg_train_time_sec": 18.15,
+      "avg_peak_mem_mb": 551.18
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 97.825,
+      "runs": [
+        {
+          "micro_f1": 96.64,
+          "macro_f1": 70.87,
+          "subset_acc": 92.27,
+          "hamming_loss": 0.0338,
+          "macro_auc": 91.32,
+          "map": 74.7,
+          "threshold": 0.15,
+          "train_time_sec": 3.93,
+          "peak_mem_mb": 126.27
+        },
+        {
+          "micro_f1": 97.22,
+          "macro_f1": 71.35,
+          "subset_acc": 94.69,
+          "hamming_loss": 0.0278,
+          "macro_auc": 81.27,
+          "map": 74.09,
+          "threshold": 0.41,
+          "train_time_sec": 4.16,
+          "peak_mem_mb": 126.27
+        },
+        {
+          "micro_f1": 97.77,
+          "macro_f1": 71.68,
+          "subset_acc": 94.93,
+          "hamming_loss": 0.0223,
+          "macro_auc": 98.71,
+          "map": 80.61,
+          "threshold": 0.31,
+          "train_time_sec": 5.25,
+          "peak_mem_mb": 126.27
+        },
+        {
+          "micro_f1": 96.08,
+          "macro_f1": 65.71,
+          "subset_acc": 90.82,
+          "hamming_loss": 0.0386,
+          "macro_auc": 85.29,
+          "map": 73.25,
+          "threshold": 0.71,
+          "train_time_sec": 2.78,
+          "peak_mem_mb": 126.27
+        },
+        {
+          "micro_f1": 96.97,
+          "macro_f1": 70.11,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.0302,
+          "macro_auc": 91.13,
+          "map": 72.7,
+          "threshold": 0.41,
+          "train_time_sec": 2.53,
+          "peak_mem_mb": 126.27
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 96.94,
+          "std": 0.63,
+          "values": [
+            96.64,
+            97.22,
+            97.77,
+            96.08,
+            96.97
+          ]
+        },
+        "macro_f1": {
+          "mean": 69.94,
+          "std": 2.44,
+          "values": [
+            70.87,
+            71.35,
+            71.68,
+            65.71,
+            70.11
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.29,
+          "std": 1.73,
+          "values": [
+            92.27,
+            94.69,
+            94.93,
+            90.82,
+            93.72
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0305,
+          "std": 0.0061,
+          "values": [
+            0.0338,
+            0.0278,
+            0.0223,
+            0.0386,
+            0.0302
+          ]
+        },
+        "macro_auc": {
+          "mean": 89.54,
+          "std": 6.64,
+          "values": [
+            91.32,
+            81.27,
+            98.71,
+            85.29,
+            91.13
+          ]
+        },
+        "map": {
+          "mean": 75.07,
+          "std": 3.19,
+          "values": [
+            74.7,
+            74.09,
+            80.61,
+            73.25,
+            72.7
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.73,
+      "avg_peak_mem_mb": 126.27
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 97.9,
+      "runs": [
+        {
+          "micro_f1": 95.56,
+          "macro_f1": 68.52,
+          "subset_acc": 92.03,
+          "hamming_loss": 0.0441,
+          "macro_auc": 81.57,
+          "map": 71.94,
+          "threshold": 0.47,
+          "train_time_sec": 4.41,
+          "peak_mem_mb": 135.52
+        },
+        {
+          "micro_f1": 97.09,
+          "macro_f1": 71.29,
+          "subset_acc": 94.44,
+          "hamming_loss": 0.029,
+          "macro_auc": 83.02,
+          "map": 74.35,
+          "threshold": 0.43,
+          "train_time_sec": 3.39,
+          "peak_mem_mb": 135.52
+        },
+        {
+          "micro_f1": 97.94,
+          "macro_f1": 71.77,
+          "subset_acc": 95.89,
+          "hamming_loss": 0.0205,
+          "macro_auc": 98.94,
+          "map": 83.85,
+          "threshold": 0.71,
+          "train_time_sec": 4.09,
+          "peak_mem_mb": 135.52
+        },
+        {
+          "micro_f1": 96.67,
+          "macro_f1": 69.77,
+          "subset_acc": 93.48,
+          "hamming_loss": 0.0332,
+          "macro_auc": 82.97,
+          "map": 76.8,
+          "threshold": 0.31,
+          "train_time_sec": 3.48,
+          "peak_mem_mb": 135.52
+        },
+        {
+          "micro_f1": 96.42,
+          "macro_f1": 69.51,
+          "subset_acc": 93.0,
+          "hamming_loss": 0.0356,
+          "macro_auc": 87.98,
+          "map": 71.99,
+          "threshold": 0.49,
+          "train_time_sec": 2.21,
+          "peak_mem_mb": 135.52
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 96.74,
+          "std": 0.87,
+          "values": [
+            95.56,
+            97.09,
+            97.94,
+            96.67,
+            96.42
+          ]
+        },
+        "macro_f1": {
+          "mean": 70.17,
+          "std": 1.34,
+          "values": [
+            68.52,
+            71.29,
+            71.77,
+            69.77,
+            69.51
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.77,
+          "std": 1.47,
+          "values": [
+            92.03,
+            94.44,
+            95.89,
+            93.48,
+            93.0
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0325,
+          "std": 0.0087,
+          "values": [
+            0.0441,
+            0.029,
+            0.0205,
+            0.0332,
+            0.0356
+          ]
+        },
+        "macro_auc": {
+          "mean": 86.9,
+          "std": 7.16,
+          "values": [
+            81.57,
+            83.02,
+            98.94,
+            82.97,
+            87.98
+          ]
+        },
+        "map": {
+          "mean": 75.79,
+          "std": 4.93,
+          "values": [
+            71.94,
+            74.35,
+            83.85,
+            76.8,
+            71.99
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.52,
+      "avg_peak_mem_mb": 135.52
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 97.895,
+      "runs": [
+        {
+          "micro_f1": 96.17,
+          "macro_f1": 69.34,
+          "subset_acc": 93.0,
+          "hamming_loss": 0.038,
+          "macro_auc": 86.94,
+          "map": 74.88,
+          "threshold": 0.49,
+          "train_time_sec": 12.95,
+          "peak_mem_mb": 174.64
+        },
+        {
+          "micro_f1": 97.26,
+          "macro_f1": 71.49,
+          "subset_acc": 93.96,
+          "hamming_loss": 0.0272,
+          "macro_auc": 84.34,
+          "map": 74.16,
+          "threshold": 0.67,
+          "train_time_sec": 10.37,
+          "peak_mem_mb": 174.64
+        },
+        {
+          "micro_f1": 97.22,
+          "macro_f1": 70.48,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0278,
+          "macro_auc": 98.36,
+          "map": 82.45,
+          "threshold": 0.47,
+          "train_time_sec": 11.81,
+          "peak_mem_mb": 174.64
+        },
+        {
+          "micro_f1": 96.12,
+          "macro_f1": 68.2,
+          "subset_acc": 92.75,
+          "hamming_loss": 0.0386,
+          "macro_auc": 77.36,
+          "map": 77.63,
+          "threshold": 0.39,
+          "train_time_sec": 8.87,
+          "peak_mem_mb": 174.64
+        },
+        {
+          "micro_f1": 96.12,
+          "macro_f1": 76.94,
+          "subset_acc": 91.79,
+          "hamming_loss": 0.0386,
+          "macro_auc": 93.83,
+          "map": 78.32,
+          "threshold": 0.37,
+          "train_time_sec": 11.25,
+          "peak_mem_mb": 174.64
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 96.58,
+          "std": 0.6,
+          "values": [
+            96.17,
+            97.26,
+            97.22,
+            96.12,
+            96.12
+          ]
+        },
+        "macro_f1": {
+          "mean": 71.29,
+          "std": 3.39,
+          "values": [
+            69.34,
+            71.49,
+            70.48,
+            68.2,
+            76.94
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.14,
+          "std": 0.97,
+          "values": [
+            93.0,
+            93.96,
+            94.2,
+            92.75,
+            91.79
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.034,
+          "std": 0.006,
+          "values": [
+            0.038,
+            0.0272,
+            0.0278,
+            0.0386,
+            0.0386
+          ]
+        },
+        "macro_auc": {
+          "mean": 88.17,
+          "std": 8.2,
+          "values": [
+            86.94,
+            84.34,
+            98.36,
+            77.36,
+            93.83
+          ]
+        },
+        "map": {
+          "mean": 77.49,
+          "std": 3.29,
+          "values": [
+            74.88,
+            74.16,
+            82.45,
+            77.63,
+            78.32
+          ]
+        }
+      },
+      "avg_train_time_sec": 11.05,
+      "avg_peak_mem_mb": 174.64
+    },
+    "Simple-HGN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 96.445,
+      "runs": [
+        {
+          "micro_f1": 93.9,
+          "macro_f1": 63.66,
+          "subset_acc": 87.68,
+          "hamming_loss": 0.061,
+          "macro_auc": 83.25,
+          "map": 72.94,
+          "threshold": 0.49,
+          "train_time_sec": 10.37,
+          "peak_mem_mb": 1100.17
+        },
+        {
+          "micro_f1": 97.5,
+          "macro_f1": 71.87,
+          "subset_acc": 94.44,
+          "hamming_loss": 0.0248,
+          "macro_auc": 69.08,
+          "map": 73.11,
+          "threshold": 0.63,
+          "train_time_sec": 15.9,
+          "peak_mem_mb": 1099.83
+        },
+        {
+          "micro_f1": 97.76,
+          "macro_f1": 71.34,
+          "subset_acc": 95.41,
+          "hamming_loss": 0.0223,
+          "macro_auc": 89.89,
+          "map": 71.54,
+          "threshold": 0.43,
+          "train_time_sec": 17.03,
+          "peak_mem_mb": 1099.83
+        },
+        {
+          "micro_f1": 96.13,
+          "macro_f1": 67.85,
+          "subset_acc": 92.51,
+          "hamming_loss": 0.0386,
+          "macro_auc": 71.78,
+          "map": 72.21,
+          "threshold": 0.45,
+          "train_time_sec": 13.45,
+          "peak_mem_mb": 1099.83
+        },
+        {
+          "micro_f1": 96.79,
+          "macro_f1": 70.08,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.032,
+          "macro_auc": 77.42,
+          "map": 72.75,
+          "threshold": 0.39,
+          "train_time_sec": 27.55,
+          "peak_mem_mb": 1099.83
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 96.42,
+          "std": 1.54,
+          "values": [
+            93.9,
+            97.5,
+            97.76,
+            96.13,
+            96.79
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.96,
+          "std": 3.34,
+          "values": [
+            63.66,
+            71.87,
+            71.34,
+            67.85,
+            70.08
+          ]
+        },
+        "subset_acc": {
+          "mean": 92.75,
+          "std": 3.03,
+          "values": [
+            87.68,
+            94.44,
+            95.41,
+            92.51,
+            93.72
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0357,
+          "std": 0.0155,
+          "values": [
+            0.061,
+            0.0248,
+            0.0223,
+            0.0386,
+            0.032
+          ]
+        },
+        "macro_auc": {
+          "mean": 78.28,
+          "std": 8.47,
+          "values": [
+            83.25,
+            69.08,
+            89.89,
+            71.78,
+            77.42
+          ]
+        },
+        "map": {
+          "mean": 72.51,
+          "std": 0.64,
+          "values": [
+            72.94,
+            73.11,
+            71.54,
+            72.21,
+            72.75
+          ]
+        }
+      },
+      "avg_train_time_sec": 16.86,
+      "avg_peak_mem_mb": 1099.9
+    },
+    "HGT": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 97.925,
+      "runs": [
+        {
+          "micro_f1": 96.1,
+          "macro_f1": 68.77,
+          "subset_acc": 92.03,
+          "hamming_loss": 0.0386,
+          "macro_auc": 84.75,
+          "map": 73.23,
+          "threshold": 0.75,
+          "train_time_sec": 16.38,
+          "peak_mem_mb": 1833.74
+        },
+        {
+          "micro_f1": 97.58,
+          "macro_f1": 71.91,
+          "subset_acc": 94.93,
+          "hamming_loss": 0.0242,
+          "macro_auc": 86.77,
+          "map": 73.08,
+          "threshold": 0.39,
+          "train_time_sec": 14.93,
+          "peak_mem_mb": 1833.74
+        },
+        {
+          "micro_f1": 97.53,
+          "macro_f1": 71.39,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0248,
+          "macro_auc": 92.62,
+          "map": 73.75,
+          "threshold": 0.15,
+          "train_time_sec": 23.08,
+          "peak_mem_mb": 1833.74
+        },
+        {
+          "micro_f1": 96.85,
+          "macro_f1": 83.75,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.0314,
+          "macro_auc": 85.89,
+          "map": 82.57,
+          "threshold": 0.37,
+          "train_time_sec": 21.82,
+          "peak_mem_mb": 1833.74
+        },
+        {
+          "micro_f1": 97.02,
+          "macro_f1": 77.88,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0296,
+          "macro_auc": 89.88,
+          "map": 77.18,
+          "threshold": 0.47,
+          "train_time_sec": 19.95,
+          "peak_mem_mb": 1833.74
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 97.02,
+          "std": 0.6,
+          "values": [
+            96.1,
+            97.58,
+            97.53,
+            96.85,
+            97.02
+          ]
+        },
+        "macro_f1": {
+          "mean": 74.74,
+          "std": 6.04,
+          "values": [
+            68.77,
+            71.91,
+            71.39,
+            83.75,
+            77.88
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.82,
+          "std": 1.09,
+          "values": [
+            92.03,
+            94.93,
+            94.2,
+            93.72,
+            94.2
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0297,
+          "std": 0.0058,
+          "values": [
+            0.0386,
+            0.0242,
+            0.0248,
+            0.0314,
+            0.0296
+          ]
+        },
+        "macro_auc": {
+          "mean": 87.98,
+          "std": 3.22,
+          "values": [
+            84.75,
+            86.77,
+            92.62,
+            85.89,
+            89.88
+          ]
+        },
+        "map": {
+          "mean": 75.96,
+          "std": 4.06,
+          "values": [
+            73.23,
+            73.08,
+            73.75,
+            82.57,
+            77.18
+          ]
+        }
+      },
+      "avg_train_time_sec": 19.23,
+      "avg_peak_mem_mb": 1833.74
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 98.06,
+      "runs": [
+        {
+          "micro_f1": 96.25,
+          "macro_f1": 68.85,
+          "subset_acc": 93.0,
+          "hamming_loss": 0.0374,
+          "macro_auc": 64.71,
+          "map": 72.02,
+          "threshold": 0.33,
+          "train_time_sec": 7.03,
+          "peak_mem_mb": 119.37
+        },
+        {
+          "micro_f1": 97.52,
+          "macro_f1": 71.73,
+          "subset_acc": 94.93,
+          "hamming_loss": 0.0248,
+          "macro_auc": 57.65,
+          "map": 73.82,
+          "threshold": 0.45,
+          "train_time_sec": 7.26,
+          "peak_mem_mb": 119.37
+        },
+        {
+          "micro_f1": 93.16,
+          "macro_f1": 64.17,
+          "subset_acc": 75.36,
+          "hamming_loss": 0.0719,
+          "macro_auc": 84.36,
+          "map": 67.69,
+          "threshold": 0.15,
+          "train_time_sec": 2.89,
+          "peak_mem_mb": 119.37
+        },
+        {
+          "micro_f1": 93.35,
+          "macro_f1": 63.44,
+          "subset_acc": 83.33,
+          "hamming_loss": 0.0676,
+          "macro_auc": 72.08,
+          "map": 69.19,
+          "threshold": 0.19,
+          "train_time_sec": 2.87,
+          "peak_mem_mb": 119.37
+        },
+        {
+          "micro_f1": 92.57,
+          "macro_f1": 61.8,
+          "subset_acc": 79.47,
+          "hamming_loss": 0.0761,
+          "macro_auc": 74.84,
+          "map": 65.75,
+          "threshold": 0.19,
+          "train_time_sec": 2.47,
+          "peak_mem_mb": 119.37
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 94.57,
+          "std": 2.18,
+          "values": [
+            96.25,
+            97.52,
+            93.16,
+            93.35,
+            92.57
+          ]
+        },
+        "macro_f1": {
+          "mean": 66.0,
+          "std": 4.14,
+          "values": [
+            68.85,
+            71.73,
+            64.17,
+            63.44,
+            61.8
+          ]
+        },
+        "subset_acc": {
+          "mean": 85.22,
+          "std": 8.5,
+          "values": [
+            93.0,
+            94.93,
+            75.36,
+            83.33,
+            79.47
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0556,
+          "std": 0.023,
+          "values": [
+            0.0374,
+            0.0248,
+            0.0719,
+            0.0676,
+            0.0761
+          ]
+        },
+        "macro_auc": {
+          "mean": 70.73,
+          "std": 10.15,
+          "values": [
+            64.71,
+            57.65,
+            84.36,
+            72.08,
+            74.84
+          ]
+        },
+        "map": {
+          "mean": 69.69,
+          "std": 3.25,
+          "values": [
+            72.02,
+            73.82,
+            67.69,
+            69.19,
+            65.75
+          ]
+        }
+      },
+      "avg_train_time_sec": 4.5,
+      "avg_peak_mem_mb": 119.37
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 98.115,
+      "runs": [
+        {
+          "micro_f1": 96.66,
+          "macro_f1": 69.91,
+          "subset_acc": 93.72,
+          "hamming_loss": 0.0332,
+          "macro_auc": 83.87,
+          "map": 74.72,
+          "threshold": 0.51,
+          "train_time_sec": 5.82,
+          "peak_mem_mb": 145.23
+        },
+        {
+          "micro_f1": 97.34,
+          "macro_f1": 71.94,
+          "subset_acc": 94.44,
+          "hamming_loss": 0.0266,
+          "macro_auc": 86.88,
+          "map": 74.59,
+          "threshold": 0.33,
+          "train_time_sec": 3.39,
+          "peak_mem_mb": 145.23
+        },
+        {
+          "micro_f1": 97.63,
+          "macro_f1": 70.94,
+          "subset_acc": 94.93,
+          "hamming_loss": 0.0236,
+          "macro_auc": 94.46,
+          "map": 73.58,
+          "threshold": 0.51,
+          "train_time_sec": 3.67,
+          "peak_mem_mb": 145.23
+        },
+        {
+          "micro_f1": 96.86,
+          "macro_f1": 84.05,
+          "subset_acc": 93.48,
+          "hamming_loss": 0.0314,
+          "macro_auc": 83.66,
+          "map": 83.16,
+          "threshold": 0.37,
+          "train_time_sec": 4.26,
+          "peak_mem_mb": 145.23
+        },
+        {
+          "micro_f1": 92.95,
+          "macro_f1": 61.37,
+          "subset_acc": 82.85,
+          "hamming_loss": 0.0713,
+          "macro_auc": 80.82,
+          "map": 70.54,
+          "threshold": 0.15,
+          "train_time_sec": 1.81,
+          "peak_mem_mb": 145.23
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 96.29,
+          "std": 1.9,
+          "values": [
+            96.66,
+            97.34,
+            97.63,
+            96.86,
+            92.95
+          ]
+        },
+        "macro_f1": {
+          "mean": 71.64,
+          "std": 8.11,
+          "values": [
+            69.91,
+            71.94,
+            70.94,
+            84.05,
+            61.37
+          ]
+        },
+        "subset_acc": {
+          "mean": 91.88,
+          "std": 5.08,
+          "values": [
+            93.72,
+            94.44,
+            94.93,
+            93.48,
+            82.85
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0372,
+          "std": 0.0194,
+          "values": [
+            0.0332,
+            0.0266,
+            0.0236,
+            0.0314,
+            0.0713
+          ]
+        },
+        "macro_auc": {
+          "mean": 85.94,
+          "std": 5.22,
+          "values": [
+            83.87,
+            86.88,
+            94.46,
+            83.66,
+            80.82
+          ]
+        },
+        "map": {
+          "mean": 75.32,
+          "std": 4.7,
+          "values": [
+            74.72,
+            74.59,
+            73.58,
+            83.16,
+            70.54
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.79,
+      "avg_peak_mem_mb": 145.23
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 98.145,
+      "runs": [
+        {
+          "micro_f1": 96.24,
+          "macro_f1": 75.04,
+          "subset_acc": 92.75,
+          "hamming_loss": 0.0374,
+          "macro_auc": 90.37,
+          "map": 75.88,
+          "threshold": 0.45,
+          "train_time_sec": 31.01,
+          "peak_mem_mb": 417.72
+        },
+        {
+          "micro_f1": 97.46,
+          "macro_f1": 71.84,
+          "subset_acc": 95.17,
+          "hamming_loss": 0.0254,
+          "macro_auc": 82.96,
+          "map": 74.31,
+          "threshold": 0.43,
+          "train_time_sec": 23.28,
+          "peak_mem_mb": 417.72
+        },
+        {
+          "micro_f1": 97.47,
+          "macro_f1": 70.99,
+          "subset_acc": 94.2,
+          "hamming_loss": 0.0254,
+          "macro_auc": 94.71,
+          "map": 76.18,
+          "threshold": 0.23,
+          "train_time_sec": 47.34,
+          "peak_mem_mb": 417.72
+        },
+        {
+          "micro_f1": 96.63,
+          "macro_f1": 76.84,
+          "subset_acc": 92.51,
+          "hamming_loss": 0.0338,
+          "macro_auc": 84.43,
+          "map": 81.24,
+          "threshold": 0.23,
+          "train_time_sec": 23.28,
+          "peak_mem_mb": 417.72
+        },
+        {
+          "micro_f1": 97.27,
+          "macro_f1": 71.18,
+          "subset_acc": 94.44,
+          "hamming_loss": 0.0272,
+          "macro_auc": 95.62,
+          "map": 80.1,
+          "threshold": 0.35,
+          "train_time_sec": 22.7,
+          "peak_mem_mb": 417.72
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 97.01,
+          "std": 0.55,
+          "values": [
+            96.24,
+            97.46,
+            97.47,
+            96.63,
+            97.27
+          ]
+        },
+        "macro_f1": {
+          "mean": 73.18,
+          "std": 2.62,
+          "values": [
+            75.04,
+            71.84,
+            70.99,
+            76.84,
+            71.18
+          ]
+        },
+        "subset_acc": {
+          "mean": 93.81,
+          "std": 1.14,
+          "values": [
+            92.75,
+            95.17,
+            94.2,
+            92.51,
+            94.44
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0298,
+          "std": 0.0055,
+          "values": [
+            0.0374,
+            0.0254,
+            0.0254,
+            0.0338,
+            0.0272
+          ]
+        },
+        "macro_auc": {
+          "mean": 89.62,
+          "std": 5.78,
+          "values": [
+            90.37,
+            82.96,
+            94.71,
+            84.43,
+            95.62
+          ]
+        },
+        "map": {
+          "mean": 77.54,
+          "std": 2.97,
+          "values": [
+            75.88,
+            74.31,
+            76.18,
+            81.24,
+            80.1
+          ]
+        }
+      },
+      "avg_train_time_sec": 29.52,
+      "avg_peak_mem_mb": 417.72
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "GAT",
+      "gain_micro_f1": -0.08,
+      "t_stat": -0.474,
+      "p_value": 0.6601857935803462
+    }
+  },
+  "Douban Movie": {
+    "dataset_stats": {
+      "num_targets": 12664,
+      "num_nodes": 34788,
+      "num_edges": 2231976,
+      "num_classes": 28,
+      "raw_num_classes": 38,
+      "multi_label_ratio": 75.03,
+      "avg_labels_per_node": 2.18,
+      "type_counts": {
+        "Movie": 12664,
+        "User": 13366,
+        "Actor": 6309,
+        "Director": 2449
+      },
+      "metapath_names": [
+        "M-U-M",
+        "M-A-M",
+        "M-D-M"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 87.747,
+        "stage1_peak_ram_mb": 308.44,
+        "stage2_time_sec": 11.543,
+        "stage2_peak_ram_mb": 531.17
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 43.115,
+      "runs": [
+        {
+          "micro_f1": 42.37,
+          "macro_f1": 8.01,
+          "subset_acc": 3.42,
+          "hamming_loss": 0.1043,
+          "macro_auc": 58.08,
+          "map": 10.9,
+          "threshold": 0.21,
+          "train_time_sec": 21.59,
+          "peak_mem_mb": 497.27
+        },
+        {
+          "micro_f1": 44.08,
+          "macro_f1": 8.28,
+          "subset_acc": 4.73,
+          "hamming_loss": 0.0945,
+          "macro_auc": 60.74,
+          "map": 12.02,
+          "threshold": 0.23,
+          "train_time_sec": 22.22,
+          "peak_mem_mb": 497.98
+        },
+        {
+          "micro_f1": 42.2,
+          "macro_f1": 6.5,
+          "subset_acc": 7.52,
+          "hamming_loss": 0.0874,
+          "macro_auc": 58.57,
+          "map": 11.82,
+          "threshold": 0.27,
+          "train_time_sec": 22.57,
+          "peak_mem_mb": 497.98
+        },
+        {
+          "micro_f1": 43.12,
+          "macro_f1": 6.57,
+          "subset_acc": 6.15,
+          "hamming_loss": 0.085,
+          "macro_auc": 57.54,
+          "map": 11.09,
+          "threshold": 0.27,
+          "train_time_sec": 22.03,
+          "peak_mem_mb": 497.98
+        },
+        {
+          "micro_f1": 42.73,
+          "macro_f1": 7.74,
+          "subset_acc": 3.95,
+          "hamming_loss": 0.0974,
+          "macro_auc": 60.35,
+          "map": 11.26,
+          "threshold": 0.23,
+          "train_time_sec": 21.88,
+          "peak_mem_mb": 497.98
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 42.9,
+          "std": 0.75,
+          "values": [
+            42.37,
+            44.08,
+            42.2,
+            43.12,
+            42.73
+          ]
+        },
+        "macro_f1": {
+          "mean": 7.42,
+          "std": 0.83,
+          "values": [
+            8.01,
+            8.28,
+            6.5,
+            6.57,
+            7.74
+          ]
+        },
+        "subset_acc": {
+          "mean": 5.15,
+          "std": 1.68,
+          "values": [
+            3.42,
+            4.73,
+            7.52,
+            6.15,
+            3.95
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0937,
+          "std": 0.0078,
+          "values": [
+            0.1043,
+            0.0945,
+            0.0874,
+            0.085,
+            0.0974
+          ]
+        },
+        "macro_auc": {
+          "mean": 59.06,
+          "std": 1.41,
+          "values": [
+            58.08,
+            60.74,
+            58.57,
+            57.54,
+            60.35
+          ]
+        },
+        "map": {
+          "mean": 11.42,
+          "std": 0.48,
+          "values": [
+            10.9,
+            12.02,
+            11.82,
+            11.09,
+            11.26
+          ]
+        }
+      },
+      "avg_train_time_sec": 22.06,
+      "avg_peak_mem_mb": 497.84
+    },
+    "GAT": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 42.365,
+      "runs": [
+        {
+          "micro_f1": 42.37,
+          "macro_f1": 5.38,
+          "subset_acc": 3.84,
+          "hamming_loss": 0.0947,
+          "macro_auc": 54.11,
+          "map": 9.73,
+          "threshold": 0.21,
+          "train_time_sec": 14.83,
+          "peak_mem_mb": 514.77
+        },
+        {
+          "micro_f1": 42.56,
+          "macro_f1": 5.38,
+          "subset_acc": 3.47,
+          "hamming_loss": 0.0929,
+          "macro_auc": 53.92,
+          "map": 9.49,
+          "threshold": 0.21,
+          "train_time_sec": 14.77,
+          "peak_mem_mb": 514.23
+        },
+        {
+          "micro_f1": 41.53,
+          "macro_f1": 4.23,
+          "subset_acc": 2.42,
+          "hamming_loss": 0.0876,
+          "macro_auc": 56.37,
+          "map": 9.62,
+          "threshold": 0.23,
+          "train_time_sec": 7.2,
+          "peak_mem_mb": 514.23
+        },
+        {
+          "micro_f1": 43.37,
+          "macro_f1": 5.51,
+          "subset_acc": 4.05,
+          "hamming_loss": 0.0909,
+          "macro_auc": 53.26,
+          "map": 9.62,
+          "threshold": 0.21,
+          "train_time_sec": 22.06,
+          "peak_mem_mb": 514.23
+        },
+        {
+          "micro_f1": 42.17,
+          "macro_f1": 5.26,
+          "subset_acc": 3.68,
+          "hamming_loss": 0.0929,
+          "macro_auc": 54.28,
+          "map": 10.06,
+          "threshold": 0.21,
+          "train_time_sec": 22.17,
+          "peak_mem_mb": 514.23
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 42.4,
+          "std": 0.67,
+          "values": [
+            42.37,
+            42.56,
+            41.53,
+            43.37,
+            42.17
+          ]
+        },
+        "macro_f1": {
+          "mean": 5.15,
+          "std": 0.52,
+          "values": [
+            5.38,
+            5.38,
+            4.23,
+            5.51,
+            5.26
+          ]
+        },
+        "subset_acc": {
+          "mean": 3.49,
+          "std": 0.64,
+          "values": [
+            3.84,
+            3.47,
+            2.42,
+            4.05,
+            3.68
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0918,
+          "std": 0.0027,
+          "values": [
+            0.0947,
+            0.0929,
+            0.0876,
+            0.0909,
+            0.0929
+          ]
+        },
+        "macro_auc": {
+          "mean": 54.39,
+          "std": 1.17,
+          "values": [
+            54.11,
+            53.92,
+            56.37,
+            53.26,
+            54.28
+          ]
+        },
+        "map": {
+          "mean": 9.7,
+          "std": 0.22,
+          "values": [
+            9.73,
+            9.49,
+            9.62,
+            9.62,
+            10.06
+          ]
+        }
+      },
+      "avg_train_time_sec": 16.21,
+      "avg_peak_mem_mb": 514.34
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 47.665,
+      "runs": [
+        {
+          "micro_f1": 46.83,
+          "macro_f1": 11.39,
+          "subset_acc": 10.26,
+          "hamming_loss": 0.0809,
+          "macro_auc": 67.34,
+          "map": 16.63,
+          "threshold": 0.25,
+          "train_time_sec": 27.74,
+          "peak_mem_mb": 541.79
+        },
+        {
+          "micro_f1": 47.9,
+          "macro_f1": 12.89,
+          "subset_acc": 7.05,
+          "hamming_loss": 0.0846,
+          "macro_auc": 66.86,
+          "map": 17.03,
+          "threshold": 0.23,
+          "train_time_sec": 27.5,
+          "peak_mem_mb": 541.46
+        },
+        {
+          "micro_f1": 47.28,
+          "macro_f1": 12.39,
+          "subset_acc": 6.89,
+          "hamming_loss": 0.0865,
+          "macro_auc": 68.79,
+          "map": 16.6,
+          "threshold": 0.23,
+          "train_time_sec": 27.28,
+          "peak_mem_mb": 541.46
+        },
+        {
+          "micro_f1": 48.25,
+          "macro_f1": 12.61,
+          "subset_acc": 8.94,
+          "hamming_loss": 0.0817,
+          "macro_auc": 66.83,
+          "map": 17.03,
+          "threshold": 0.25,
+          "train_time_sec": 27.55,
+          "peak_mem_mb": 541.46
+        },
+        {
+          "micro_f1": 47.51,
+          "macro_f1": 11.39,
+          "subset_acc": 11.99,
+          "hamming_loss": 0.0755,
+          "macro_auc": 67.9,
+          "map": 16.69,
+          "threshold": 0.27,
+          "train_time_sec": 28.05,
+          "peak_mem_mb": 541.46
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 47.55,
+          "std": 0.55,
+          "values": [
+            46.83,
+            47.9,
+            47.28,
+            48.25,
+            47.51
+          ]
+        },
+        "macro_f1": {
+          "mean": 12.13,
+          "std": 0.7,
+          "values": [
+            11.39,
+            12.89,
+            12.39,
+            12.61,
+            11.39
+          ]
+        },
+        "subset_acc": {
+          "mean": 9.03,
+          "std": 2.17,
+          "values": [
+            10.26,
+            7.05,
+            6.89,
+            8.94,
+            11.99
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0818,
+          "std": 0.0042,
+          "values": [
+            0.0809,
+            0.0846,
+            0.0865,
+            0.0817,
+            0.0755
+          ]
+        },
+        "macro_auc": {
+          "mean": 67.54,
+          "std": 0.82,
+          "values": [
+            67.34,
+            66.86,
+            68.79,
+            66.83,
+            67.9
+          ]
+        },
+        "map": {
+          "mean": 16.8,
+          "std": 0.22,
+          "values": [
+            16.63,
+            17.03,
+            16.6,
+            17.03,
+            16.69
+          ]
+        }
+      },
+      "avg_train_time_sec": 27.62,
+      "avg_peak_mem_mb": 541.53
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 45.245,
+      "runs": [
+        {
+          "micro_f1": 44.21,
+          "macro_f1": 10.21,
+          "subset_acc": 7.42,
+          "hamming_loss": 0.0957,
+          "macro_auc": 64.92,
+          "map": 13.93,
+          "threshold": 0.21,
+          "train_time_sec": 63.32,
+          "peak_mem_mb": 1212.1
+        },
+        {
+          "micro_f1": 46.02,
+          "macro_f1": 10.32,
+          "subset_acc": 7.73,
+          "hamming_loss": 0.0865,
+          "macro_auc": 64.76,
+          "map": 14.81,
+          "threshold": 0.23,
+          "train_time_sec": 63.65,
+          "peak_mem_mb": 1211.7
+        },
+        {
+          "micro_f1": 43.54,
+          "macro_f1": 8.95,
+          "subset_acc": 5.31,
+          "hamming_loss": 0.1034,
+          "macro_auc": 63.47,
+          "map": 13.16,
+          "threshold": 0.19,
+          "train_time_sec": 63.2,
+          "peak_mem_mb": 1209.96
+        },
+        {
+          "micro_f1": 45.49,
+          "macro_f1": 10.99,
+          "subset_acc": 4.79,
+          "hamming_loss": 0.101,
+          "macro_auc": 63.59,
+          "map": 14.1,
+          "threshold": 0.19,
+          "train_time_sec": 63.77,
+          "peak_mem_mb": 1209.96
+        },
+        {
+          "micro_f1": 44.8,
+          "macro_f1": 10.55,
+          "subset_acc": 7.26,
+          "hamming_loss": 0.0961,
+          "macro_auc": 65.08,
+          "map": 14.09,
+          "threshold": 0.21,
+          "train_time_sec": 4324.51,
+          "peak_mem_mb": 1209.96
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 44.81,
+          "std": 0.99,
+          "values": [
+            44.21,
+            46.02,
+            43.54,
+            45.49,
+            44.8
+          ]
+        },
+        "macro_f1": {
+          "mean": 10.2,
+          "std": 0.76,
+          "values": [
+            10.21,
+            10.32,
+            8.95,
+            10.99,
+            10.55
+          ]
+        },
+        "subset_acc": {
+          "mean": 6.5,
+          "std": 1.35,
+          "values": [
+            7.42,
+            7.73,
+            5.31,
+            4.79,
+            7.26
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0965,
+          "std": 0.0065,
+          "values": [
+            0.0957,
+            0.0865,
+            0.1034,
+            0.101,
+            0.0961
+          ]
+        },
+        "macro_auc": {
+          "mean": 64.36,
+          "std": 0.77,
+          "values": [
+            64.92,
+            64.76,
+            63.47,
+            63.59,
+            65.08
+          ]
+        },
+        "map": {
+          "mean": 14.02,
+          "std": 0.59,
+          "values": [
+            13.93,
+            14.81,
+            13.16,
+            14.1,
+            14.09
+          ]
+        }
+      },
+      "avg_train_time_sec": 915.69,
+      "avg_peak_mem_mb": 1210.74
+    },
+    "Simple-HGN": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "HGT": {
+      "status": "OOM",
+      "runs": [],
+      "selected_config": null
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 48.325,
+      "runs": [
+        {
+          "micro_f1": 47.68,
+          "macro_f1": 13.57,
+          "subset_acc": 9.1,
+          "hamming_loss": 0.084,
+          "macro_auc": 71.95,
+          "map": 19.4,
+          "threshold": 0.23,
+          "train_time_sec": 20.73,
+          "peak_mem_mb": 477.07
+        },
+        {
+          "micro_f1": 49.2,
+          "macro_f1": 14.17,
+          "subset_acc": 10.73,
+          "hamming_loss": 0.0793,
+          "macro_auc": 71.95,
+          "map": 19.65,
+          "threshold": 0.25,
+          "train_time_sec": 20.94,
+          "peak_mem_mb": 475.52
+        },
+        {
+          "micro_f1": 47.82,
+          "macro_f1": 14.29,
+          "subset_acc": 7.79,
+          "hamming_loss": 0.091,
+          "macro_auc": 73.69,
+          "map": 23.28,
+          "threshold": 0.21,
+          "train_time_sec": 21.23,
+          "peak_mem_mb": 475.9
+        },
+        {
+          "micro_f1": 48.63,
+          "macro_f1": 12.8,
+          "subset_acc": 10.1,
+          "hamming_loss": 0.0793,
+          "macro_auc": 71.95,
+          "map": 18.93,
+          "threshold": 0.25,
+          "train_time_sec": 21.24,
+          "peak_mem_mb": 475.52
+        },
+        {
+          "micro_f1": 47.45,
+          "macro_f1": 12.65,
+          "subset_acc": 9.31,
+          "hamming_loss": 0.0848,
+          "macro_auc": 70.47,
+          "map": 18.18,
+          "threshold": 0.23,
+          "train_time_sec": 21.02,
+          "peak_mem_mb": 475.9
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 48.16,
+          "std": 0.73,
+          "values": [
+            47.68,
+            49.2,
+            47.82,
+            48.63,
+            47.45
+          ]
+        },
+        "macro_f1": {
+          "mean": 13.5,
+          "std": 0.76,
+          "values": [
+            13.57,
+            14.17,
+            14.29,
+            12.8,
+            12.65
+          ]
+        },
+        "subset_acc": {
+          "mean": 9.41,
+          "std": 1.11,
+          "values": [
+            9.1,
+            10.73,
+            7.79,
+            10.1,
+            9.31
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0837,
+          "std": 0.0048,
+          "values": [
+            0.084,
+            0.0793,
+            0.091,
+            0.0793,
+            0.0848
+          ]
+        },
+        "macro_auc": {
+          "mean": 72.0,
+          "std": 1.14,
+          "values": [
+            71.95,
+            71.95,
+            73.69,
+            71.95,
+            70.47
+          ]
+        },
+        "map": {
+          "mean": 19.89,
+          "std": 1.98,
+          "values": [
+            19.4,
+            19.65,
+            23.28,
+            18.93,
+            18.18
+          ]
+        }
+      },
+      "avg_train_time_sec": 21.03,
+      "avg_peak_mem_mb": 475.98
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 47.99,
+      "runs": [
+        {
+          "micro_f1": 47.72,
+          "macro_f1": 12.04,
+          "subset_acc": 12.26,
+          "hamming_loss": 0.0755,
+          "macro_auc": 70.88,
+          "map": 18.23,
+          "threshold": 0.27,
+          "train_time_sec": 23.73,
+          "peak_mem_mb": 589.85
+        },
+        {
+          "micro_f1": 47.97,
+          "macro_f1": 12.89,
+          "subset_acc": 7.89,
+          "hamming_loss": 0.0871,
+          "macro_auc": 69.25,
+          "map": 17.71,
+          "threshold": 0.21,
+          "train_time_sec": 23.68,
+          "peak_mem_mb": 590.17
+        },
+        {
+          "micro_f1": 48.06,
+          "macro_f1": 13.26,
+          "subset_acc": 7.84,
+          "hamming_loss": 0.0876,
+          "macro_auc": 71.14,
+          "map": 18.29,
+          "threshold": 0.21,
+          "train_time_sec": 23.97,
+          "peak_mem_mb": 589.56
+        },
+        {
+          "micro_f1": 47.56,
+          "macro_f1": 11.64,
+          "subset_acc": 7.15,
+          "hamming_loss": 0.0871,
+          "macro_auc": 68.0,
+          "map": 16.55,
+          "threshold": 0.21,
+          "train_time_sec": 24.1,
+          "peak_mem_mb": 590.77
+        },
+        {
+          "micro_f1": 48.78,
+          "macro_f1": 14.2,
+          "subset_acc": 10.42,
+          "hamming_loss": 0.0816,
+          "macro_auc": 71.29,
+          "map": 18.83,
+          "threshold": 0.23,
+          "train_time_sec": 24.89,
+          "peak_mem_mb": 589.12
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 48.02,
+          "std": 0.47,
+          "values": [
+            47.72,
+            47.97,
+            48.06,
+            47.56,
+            48.78
+          ]
+        },
+        "macro_f1": {
+          "mean": 12.81,
+          "std": 1.01,
+          "values": [
+            12.04,
+            12.89,
+            13.26,
+            11.64,
+            14.2
+          ]
+        },
+        "subset_acc": {
+          "mean": 9.11,
+          "std": 2.16,
+          "values": [
+            12.26,
+            7.89,
+            7.84,
+            7.15,
+            10.42
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0838,
+          "std": 0.0052,
+          "values": [
+            0.0755,
+            0.0871,
+            0.0876,
+            0.0871,
+            0.0816
+          ]
+        },
+        "macro_auc": {
+          "mean": 70.11,
+          "std": 1.44,
+          "values": [
+            70.88,
+            69.25,
+            71.14,
+            68.0,
+            71.29
+          ]
+        },
+        "map": {
+          "mean": 17.92,
+          "std": 0.86,
+          "values": [
+            18.23,
+            17.71,
+            18.29,
+            16.55,
+            18.83
+          ]
+        }
+      },
+      "avg_train_time_sec": 24.07,
+      "avg_peak_mem_mb": 589.89
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 53.77,
+      "runs": [
+        {
+          "micro_f1": 52.96,
+          "macro_f1": 30.56,
+          "subset_acc": 12.41,
+          "hamming_loss": 0.0749,
+          "macro_auc": 81.19,
+          "map": 29.3,
+          "threshold": 0.37,
+          "train_time_sec": 285.8,
+          "peak_mem_mb": 633.07
+        },
+        {
+          "micro_f1": 52.72,
+          "macro_f1": 28.15,
+          "subset_acc": 12.26,
+          "hamming_loss": 0.0782,
+          "macro_auc": 81.24,
+          "map": 28.33,
+          "threshold": 0.33,
+          "train_time_sec": 224.91,
+          "peak_mem_mb": 633.39
+        },
+        {
+          "micro_f1": 53.11,
+          "macro_f1": 27.77,
+          "subset_acc": 11.31,
+          "hamming_loss": 0.0762,
+          "macro_auc": 83.02,
+          "map": 28.78,
+          "threshold": 0.35,
+          "train_time_sec": 207.62,
+          "peak_mem_mb": 633.39
+        },
+        {
+          "micro_f1": 52.98,
+          "macro_f1": 28.65,
+          "subset_acc": 15.31,
+          "hamming_loss": 0.0737,
+          "macro_auc": 80.97,
+          "map": 28.62,
+          "threshold": 0.39,
+          "train_time_sec": 338.33,
+          "peak_mem_mb": 633.39
+        },
+        {
+          "micro_f1": 53.12,
+          "macro_f1": 28.95,
+          "subset_acc": 13.94,
+          "hamming_loss": 0.0726,
+          "macro_auc": 80.95,
+          "map": 28.83,
+          "threshold": 0.41,
+          "train_time_sec": 299.41,
+          "peak_mem_mb": 633.39
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 52.98,
+          "std": 0.16,
+          "values": [
+            52.96,
+            52.72,
+            53.11,
+            52.98,
+            53.12
+          ]
+        },
+        "macro_f1": {
+          "mean": 28.82,
+          "std": 1.08,
+          "values": [
+            30.56,
+            28.15,
+            27.77,
+            28.65,
+            28.95
+          ]
+        },
+        "subset_acc": {
+          "mean": 13.05,
+          "std": 1.58,
+          "values": [
+            12.41,
+            12.26,
+            11.31,
+            15.31,
+            13.94
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.0751,
+          "std": 0.0022,
+          "values": [
+            0.0749,
+            0.0782,
+            0.0762,
+            0.0737,
+            0.0726
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.47,
+          "std": 0.87,
+          "values": [
+            81.19,
+            81.24,
+            83.02,
+            80.97,
+            80.95
+          ]
+        },
+        "map": {
+          "mean": 28.77,
+          "std": 0.35,
+          "values": [
+            29.3,
+            28.33,
+            28.78,
+            28.62,
+            28.83
+          ]
+        }
+      },
+      "avg_train_time_sec": 271.21,
+      "avg_peak_mem_mb": 633.33
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "HINormer",
+      "gain_micro_f1": 4.82,
+      "t_stat": 12.3159,
+      "p_value": 0.00024971332227289694
+    }
+  },
+  "IMDB": {
+    "dataset_stats": {
+      "num_targets": 4573,
+      "num_nodes": 19933,
+      "num_edges": 80682,
+      "num_classes": 5,
+      "raw_num_classes": 5,
+      "multi_label_ratio": 58.69,
+      "avg_labels_per_node": 1.74,
+      "type_counts": {
+        "Movie": 4573,
+        "Director": 2207,
+        "Actor": 5589,
+        "Keyword": 7564
+      },
+      "metapath_names": [
+        "M-D-M",
+        "M-A-M",
+        "M-K-M"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 2.606,
+        "stage1_peak_ram_mb": 95.95,
+        "stage2_time_sec": 3.606,
+        "stage2_peak_ram_mb": 65.74
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 71.05,
+      "runs": [
+        {
+          "micro_f1": 71.71,
+          "macro_f1": 69.12,
+          "subset_acc": 33.04,
+          "hamming_loss": 0.2058,
+          "macro_auc": 85.06,
+          "map": 73.67,
+          "threshold": 0.35,
+          "train_time_sec": 6.25,
+          "peak_mem_mb": 165.15
+        },
+        {
+          "micro_f1": 70.75,
+          "macro_f1": 68.32,
+          "subset_acc": 27.95,
+          "hamming_loss": 0.2183,
+          "macro_auc": 84.33,
+          "map": 73.97,
+          "threshold": 0.33,
+          "train_time_sec": 5.07,
+          "peak_mem_mb": 165.15
+        },
+        {
+          "micro_f1": 71.05,
+          "macro_f1": 68.58,
+          "subset_acc": 34.79,
+          "hamming_loss": 0.2116,
+          "macro_auc": 82.86,
+          "map": 71.39,
+          "threshold": 0.35,
+          "train_time_sec": 5.89,
+          "peak_mem_mb": 165.15
+        },
+        {
+          "micro_f1": 69.05,
+          "macro_f1": 66.59,
+          "subset_acc": 32.02,
+          "hamming_loss": 0.2242,
+          "macro_auc": 82.2,
+          "map": 71.25,
+          "threshold": 0.39,
+          "train_time_sec": 4.75,
+          "peak_mem_mb": 165.15
+        },
+        {
+          "micro_f1": 69.82,
+          "macro_f1": 67.37,
+          "subset_acc": 29.99,
+          "hamming_loss": 0.2265,
+          "macro_auc": 83.06,
+          "map": 72.52,
+          "threshold": 0.33,
+          "train_time_sec": 5.29,
+          "peak_mem_mb": 165.15
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.48,
+          "std": 1.05,
+          "values": [
+            71.71,
+            70.75,
+            71.05,
+            69.05,
+            69.82
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.0,
+          "std": 1.01,
+          "values": [
+            69.12,
+            68.32,
+            68.58,
+            66.59,
+            67.37
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.56,
+          "std": 2.66,
+          "values": [
+            33.04,
+            27.95,
+            34.79,
+            32.02,
+            29.99
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2173,
+          "std": 0.0086,
+          "values": [
+            0.2058,
+            0.2183,
+            0.2116,
+            0.2242,
+            0.2265
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.5,
+          "std": 1.16,
+          "values": [
+            85.06,
+            84.33,
+            82.86,
+            82.2,
+            83.06
+          ]
+        },
+        "map": {
+          "mean": 72.56,
+          "std": 1.26,
+          "values": [
+            73.67,
+            73.97,
+            71.39,
+            71.25,
+            72.52
+          ]
+        }
+      },
+      "avg_train_time_sec": 5.45,
+      "avg_peak_mem_mb": 165.15
+    },
+    "GAT": {
+      "selected_config": {
+        "lr": 0.001,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 70.97,
+      "runs": [
+        {
+          "micro_f1": 72.26,
+          "macro_f1": 70.16,
+          "subset_acc": 30.13,
+          "hamming_loss": 0.2125,
+          "macro_auc": 86.07,
+          "map": 76.18,
+          "threshold": 0.29,
+          "train_time_sec": 23.35,
+          "peak_mem_mb": 1716.52
+        },
+        {
+          "micro_f1": 71.26,
+          "macro_f1": 68.32,
+          "subset_acc": 29.99,
+          "hamming_loss": 0.2087,
+          "macro_auc": 84.71,
+          "map": 74.65,
+          "threshold": 0.37,
+          "train_time_sec": 22.82,
+          "peak_mem_mb": 1716.52
+        },
+        {
+          "micro_f1": 70.49,
+          "macro_f1": 67.46,
+          "subset_acc": 33.04,
+          "hamming_loss": 0.2154,
+          "macro_auc": 83.62,
+          "map": 73.17,
+          "threshold": 0.37,
+          "train_time_sec": 20.0,
+          "peak_mem_mb": 1716.52
+        },
+        {
+          "micro_f1": 69.41,
+          "macro_f1": 66.56,
+          "subset_acc": 32.02,
+          "hamming_loss": 0.2271,
+          "macro_auc": 82.88,
+          "map": 72.47,
+          "threshold": 0.35,
+          "train_time_sec": 23.11,
+          "peak_mem_mb": 1716.52
+        },
+        {
+          "micro_f1": 69.76,
+          "macro_f1": 67.27,
+          "subset_acc": 28.82,
+          "hamming_loss": 0.2279,
+          "macro_auc": 83.64,
+          "map": 73.72,
+          "threshold": 0.33,
+          "train_time_sec": 19.2,
+          "peak_mem_mb": 1716.52
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.64,
+          "std": 1.15,
+          "values": [
+            72.26,
+            71.26,
+            70.49,
+            69.41,
+            69.76
+          ]
+        },
+        "macro_f1": {
+          "mean": 67.95,
+          "std": 1.38,
+          "values": [
+            70.16,
+            68.32,
+            67.46,
+            66.56,
+            67.27
+          ]
+        },
+        "subset_acc": {
+          "mean": 30.8,
+          "std": 1.7,
+          "values": [
+            30.13,
+            29.99,
+            33.04,
+            32.02,
+            28.82
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2183,
+          "std": 0.0087,
+          "values": [
+            0.2125,
+            0.2087,
+            0.2154,
+            0.2271,
+            0.2279
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.18,
+          "std": 1.24,
+          "values": [
+            86.07,
+            84.71,
+            83.62,
+            82.88,
+            83.64
+          ]
+        },
+        "map": {
+          "mean": 74.04,
+          "std": 1.44,
+          "values": [
+            76.18,
+            74.65,
+            73.17,
+            72.47,
+            73.72
+          ]
+        }
+      },
+      "avg_train_time_sec": 21.7,
+      "avg_peak_mem_mb": 1716.52
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 68.93,
+      "runs": [
+        {
+          "micro_f1": 69.01,
+          "macro_f1": 66.14,
+          "subset_acc": 29.99,
+          "hamming_loss": 0.2288,
+          "macro_auc": 82.67,
+          "map": 70.6,
+          "threshold": 0.33,
+          "train_time_sec": 6.89,
+          "peak_mem_mb": 176.3
+        },
+        {
+          "micro_f1": 68.81,
+          "macro_f1": 66.4,
+          "subset_acc": 22.85,
+          "hamming_loss": 0.2451,
+          "macro_auc": 82.22,
+          "map": 70.3,
+          "threshold": 0.21,
+          "train_time_sec": 5.86,
+          "peak_mem_mb": 176.3
+        },
+        {
+          "micro_f1": 68.83,
+          "macro_f1": 66.04,
+          "subset_acc": 29.11,
+          "hamming_loss": 0.232,
+          "macro_auc": 81.67,
+          "map": 70.25,
+          "threshold": 0.33,
+          "train_time_sec": 5.89,
+          "peak_mem_mb": 176.3
+        },
+        {
+          "micro_f1": 68.7,
+          "macro_f1": 66.43,
+          "subset_acc": 30.57,
+          "hamming_loss": 0.2358,
+          "macro_auc": 80.84,
+          "map": 69.06,
+          "threshold": 0.29,
+          "train_time_sec": 6.64,
+          "peak_mem_mb": 176.3
+        },
+        {
+          "micro_f1": 66.56,
+          "macro_f1": 63.43,
+          "subset_acc": 28.09,
+          "hamming_loss": 0.2364,
+          "macro_auc": 80.35,
+          "map": 68.01,
+          "threshold": 0.37,
+          "train_time_sec": 7.37,
+          "peak_mem_mb": 176.3
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 68.38,
+          "std": 1.02,
+          "values": [
+            69.01,
+            68.81,
+            68.83,
+            68.7,
+            66.56
+          ]
+        },
+        "macro_f1": {
+          "mean": 65.69,
+          "std": 1.27,
+          "values": [
+            66.14,
+            66.4,
+            66.04,
+            66.43,
+            63.43
+          ]
+        },
+        "subset_acc": {
+          "mean": 28.12,
+          "std": 3.09,
+          "values": [
+            29.99,
+            22.85,
+            29.11,
+            30.57,
+            28.09
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2356,
+          "std": 0.0061,
+          "values": [
+            0.2288,
+            0.2451,
+            0.232,
+            0.2358,
+            0.2364
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.55,
+          "std": 0.96,
+          "values": [
+            82.67,
+            82.22,
+            81.67,
+            80.84,
+            80.35
+          ]
+        },
+        "map": {
+          "mean": 69.64,
+          "std": 1.09,
+          "values": [
+            70.6,
+            70.3,
+            70.25,
+            69.06,
+            68.01
+          ]
+        }
+      },
+      "avg_train_time_sec": 6.53,
+      "avg_peak_mem_mb": 176.3
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.001,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 71.575,
+      "runs": [
+        {
+          "micro_f1": 72.15,
+          "macro_f1": 69.78,
+          "subset_acc": 31.88,
+          "hamming_loss": 0.2102,
+          "macro_auc": 85.81,
+          "map": 75.89,
+          "threshold": 0.31,
+          "train_time_sec": 8.98,
+          "peak_mem_mb": 193.71
+        },
+        {
+          "micro_f1": 71.4,
+          "macro_f1": 68.12,
+          "subset_acc": 34.64,
+          "hamming_loss": 0.1968,
+          "macro_auc": 84.86,
+          "map": 75.52,
+          "threshold": 0.45,
+          "train_time_sec": 8.12,
+          "peak_mem_mb": 193.71
+        },
+        {
+          "micro_f1": 70.08,
+          "macro_f1": 67.78,
+          "subset_acc": 28.82,
+          "hamming_loss": 0.2277,
+          "macro_auc": 83.25,
+          "map": 72.71,
+          "threshold": 0.33,
+          "train_time_sec": 9.28,
+          "peak_mem_mb": 193.71
+        },
+        {
+          "micro_f1": 69.47,
+          "macro_f1": 66.5,
+          "subset_acc": 33.62,
+          "hamming_loss": 0.218,
+          "macro_auc": 82.82,
+          "map": 72.67,
+          "threshold": 0.41,
+          "train_time_sec": 7.78,
+          "peak_mem_mb": 193.71
+        },
+        {
+          "micro_f1": 70.53,
+          "macro_f1": 67.97,
+          "subset_acc": 33.33,
+          "hamming_loss": 0.2116,
+          "macro_auc": 83.53,
+          "map": 73.12,
+          "threshold": 0.37,
+          "train_time_sec": 8.21,
+          "peak_mem_mb": 193.71
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.73,
+          "std": 1.06,
+          "values": [
+            72.15,
+            71.4,
+            70.08,
+            69.47,
+            70.53
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.03,
+          "std": 1.17,
+          "values": [
+            69.78,
+            68.12,
+            67.78,
+            66.5,
+            67.97
+          ]
+        },
+        "subset_acc": {
+          "mean": 32.46,
+          "std": 2.26,
+          "values": [
+            31.88,
+            34.64,
+            28.82,
+            33.62,
+            33.33
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2129,
+          "std": 0.0113,
+          "values": [
+            0.2102,
+            0.1968,
+            0.2277,
+            0.218,
+            0.2116
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.05,
+          "std": 1.24,
+          "values": [
+            85.81,
+            84.86,
+            83.25,
+            82.82,
+            83.53
+          ]
+        },
+        "map": {
+          "mean": 73.98,
+          "std": 1.59,
+          "values": [
+            75.89,
+            75.52,
+            72.71,
+            72.67,
+            73.12
+          ]
+        }
+      },
+      "avg_train_time_sec": 8.47,
+      "avg_peak_mem_mb": 193.71
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 71.465,
+      "runs": [
+        {
+          "micro_f1": 71.79,
+          "macro_f1": 68.96,
+          "subset_acc": 34.35,
+          "hamming_loss": 0.202,
+          "macro_auc": 85.82,
+          "map": 76.14,
+          "threshold": 0.37,
+          "train_time_sec": 19.12,
+          "peak_mem_mb": 260.5
+        },
+        {
+          "micro_f1": 71.91,
+          "macro_f1": 69.75,
+          "subset_acc": 28.09,
+          "hamming_loss": 0.2192,
+          "macro_auc": 85.13,
+          "map": 75.89,
+          "threshold": 0.23,
+          "train_time_sec": 23.77,
+          "peak_mem_mb": 260.5
+        },
+        {
+          "micro_f1": 71.54,
+          "macro_f1": 69.26,
+          "subset_acc": 34.64,
+          "hamming_loss": 0.2111,
+          "macro_auc": 84.12,
+          "map": 74.64,
+          "threshold": 0.31,
+          "train_time_sec": 19.95,
+          "peak_mem_mb": 260.5
+        },
+        {
+          "micro_f1": 68.65,
+          "macro_f1": 65.65,
+          "subset_acc": 31.73,
+          "hamming_loss": 0.2175,
+          "macro_auc": 83.09,
+          "map": 73.52,
+          "threshold": 0.47,
+          "train_time_sec": 14.04,
+          "peak_mem_mb": 260.5
+        },
+        {
+          "micro_f1": 69.61,
+          "macro_f1": 67.14,
+          "subset_acc": 26.35,
+          "hamming_loss": 0.2361,
+          "macro_auc": 83.54,
+          "map": 73.72,
+          "threshold": 0.23,
+          "train_time_sec": 19.37,
+          "peak_mem_mb": 260.5
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.7,
+          "std": 1.48,
+          "values": [
+            71.79,
+            71.91,
+            71.54,
+            68.65,
+            69.61
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.15,
+          "std": 1.71,
+          "values": [
+            68.96,
+            69.75,
+            69.26,
+            65.65,
+            67.14
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.03,
+          "std": 3.71,
+          "values": [
+            34.35,
+            28.09,
+            34.64,
+            31.73,
+            26.35
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2172,
+          "std": 0.0125,
+          "values": [
+            0.202,
+            0.2192,
+            0.2111,
+            0.2175,
+            0.2361
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.34,
+          "std": 1.13,
+          "values": [
+            85.82,
+            85.13,
+            84.12,
+            83.09,
+            83.54
+          ]
+        },
+        "map": {
+          "mean": 74.78,
+          "std": 1.21,
+          "values": [
+            76.14,
+            75.89,
+            74.64,
+            73.52,
+            73.72
+          ]
+        }
+      },
+      "avg_train_time_sec": 19.25,
+      "avg_peak_mem_mb": 260.5
+    },
+    "Simple-HGN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 69.91,
+      "runs": [
+        {
+          "micro_f1": 71.7,
+          "macro_f1": 68.96,
+          "subset_acc": 35.81,
+          "hamming_loss": 0.2009,
+          "macro_auc": 83.91,
+          "map": 73.53,
+          "threshold": 0.39,
+          "train_time_sec": 20.76,
+          "peak_mem_mb": 1844.4
+        },
+        {
+          "micro_f1": 71.57,
+          "macro_f1": 69.25,
+          "subset_acc": 33.33,
+          "hamming_loss": 0.2058,
+          "macro_auc": 83.4,
+          "map": 72.25,
+          "threshold": 0.37,
+          "train_time_sec": 24.92,
+          "peak_mem_mb": 1844.4
+        },
+        {
+          "micro_f1": 69.24,
+          "macro_f1": 66.22,
+          "subset_acc": 31.0,
+          "hamming_loss": 0.2277,
+          "macro_auc": 81.79,
+          "map": 69.37,
+          "threshold": 0.39,
+          "train_time_sec": 13.33,
+          "peak_mem_mb": 1844.4
+        },
+        {
+          "micro_f1": 70.49,
+          "macro_f1": 68.01,
+          "subset_acc": 32.31,
+          "hamming_loss": 0.2218,
+          "macro_auc": 80.97,
+          "map": 70.07,
+          "threshold": 0.33,
+          "train_time_sec": 22.43,
+          "peak_mem_mb": 1844.4
+        },
+        {
+          "micro_f1": 69.23,
+          "macro_f1": 66.68,
+          "subset_acc": 31.73,
+          "hamming_loss": 0.2236,
+          "macro_auc": 81.67,
+          "map": 70.69,
+          "threshold": 0.33,
+          "train_time_sec": 22.35,
+          "peak_mem_mb": 1844.4
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.45,
+          "std": 1.2,
+          "values": [
+            71.7,
+            71.57,
+            69.24,
+            70.49,
+            69.23
+          ]
+        },
+        "macro_f1": {
+          "mean": 67.82,
+          "std": 1.35,
+          "values": [
+            68.96,
+            69.25,
+            66.22,
+            68.01,
+            66.68
+          ]
+        },
+        "subset_acc": {
+          "mean": 32.84,
+          "std": 1.87,
+          "values": [
+            35.81,
+            33.33,
+            31.0,
+            32.31,
+            31.73
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.216,
+          "std": 0.0118,
+          "values": [
+            0.2009,
+            0.2058,
+            0.2277,
+            0.2218,
+            0.2236
+          ]
+        },
+        "macro_auc": {
+          "mean": 82.35,
+          "std": 1.25,
+          "values": [
+            83.91,
+            83.4,
+            81.79,
+            80.97,
+            81.67
+          ]
+        },
+        "map": {
+          "mean": 71.18,
+          "std": 1.69,
+          "values": [
+            73.53,
+            72.25,
+            69.37,
+            70.07,
+            70.69
+          ]
+        }
+      },
+      "avg_train_time_sec": 20.76,
+      "avg_peak_mem_mb": 1844.4
+    },
+    "HGT": {
+      "selected_config": {
+        "lr": 0.001,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 71.365,
+      "runs": [
+        {
+          "micro_f1": 71.83,
+          "macro_f1": 69.53,
+          "subset_acc": 29.11,
+          "hamming_loss": 0.2137,
+          "macro_auc": 85.99,
+          "map": 76.64,
+          "threshold": 0.29,
+          "train_time_sec": 23.17,
+          "peak_mem_mb": 2119.58
+        },
+        {
+          "micro_f1": 71.9,
+          "macro_f1": 69.15,
+          "subset_acc": 29.26,
+          "hamming_loss": 0.2073,
+          "macro_auc": 84.94,
+          "map": 76.5,
+          "threshold": 0.31,
+          "train_time_sec": 28.88,
+          "peak_mem_mb": 2119.21
+        },
+        {
+          "micro_f1": 71.16,
+          "macro_f1": 67.57,
+          "subset_acc": 35.95,
+          "hamming_loss": 0.1991,
+          "macro_auc": 83.77,
+          "map": 74.66,
+          "threshold": 0.43,
+          "train_time_sec": 22.6,
+          "peak_mem_mb": 2119.21
+        },
+        {
+          "micro_f1": 70.94,
+          "macro_f1": 68.49,
+          "subset_acc": 32.61,
+          "hamming_loss": 0.2151,
+          "macro_auc": 83.29,
+          "map": 74.08,
+          "threshold": 0.31,
+          "train_time_sec": 28.88,
+          "peak_mem_mb": 2119.21
+        },
+        {
+          "micro_f1": 69.32,
+          "macro_f1": 66.01,
+          "subset_acc": 32.61,
+          "hamming_loss": 0.2111,
+          "macro_auc": 83.34,
+          "map": 74.06,
+          "threshold": 0.41,
+          "train_time_sec": 22.27,
+          "peak_mem_mb": 2119.21
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 71.03,
+          "std": 1.04,
+          "values": [
+            71.83,
+            71.9,
+            71.16,
+            70.94,
+            69.32
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.15,
+          "std": 1.41,
+          "values": [
+            69.53,
+            69.15,
+            67.57,
+            68.49,
+            66.01
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.91,
+          "std": 2.84,
+          "values": [
+            29.11,
+            29.26,
+            35.95,
+            32.61,
+            32.61
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2093,
+          "std": 0.0064,
+          "values": [
+            0.2137,
+            0.2073,
+            0.1991,
+            0.2151,
+            0.2111
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.27,
+          "std": 1.17,
+          "values": [
+            85.99,
+            84.94,
+            83.77,
+            83.29,
+            83.34
+          ]
+        },
+        "map": {
+          "mean": 75.19,
+          "std": 1.29,
+          "values": [
+            76.64,
+            76.5,
+            74.66,
+            74.08,
+            74.06
+          ]
+        }
+      },
+      "avg_train_time_sec": 25.16,
+      "avg_peak_mem_mb": 2119.28
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 70.035,
+      "runs": [
+        {
+          "micro_f1": 69.74,
+          "macro_f1": 67.35,
+          "subset_acc": 33.04,
+          "hamming_loss": 0.2143,
+          "macro_auc": 83.81,
+          "map": 73.8,
+          "threshold": 0.37,
+          "train_time_sec": 3.56,
+          "peak_mem_mb": 177.71
+        },
+        {
+          "micro_f1": 70.32,
+          "macro_f1": 67.96,
+          "subset_acc": 25.62,
+          "hamming_loss": 0.2303,
+          "macro_auc": 83.38,
+          "map": 74.21,
+          "threshold": 0.31,
+          "train_time_sec": 3.3,
+          "peak_mem_mb": 177.71
+        },
+        {
+          "micro_f1": 69.37,
+          "macro_f1": 66.79,
+          "subset_acc": 31.44,
+          "hamming_loss": 0.2198,
+          "macro_auc": 82.76,
+          "map": 72.83,
+          "threshold": 0.39,
+          "train_time_sec": 3.15,
+          "peak_mem_mb": 177.71
+        },
+        {
+          "micro_f1": 69.06,
+          "macro_f1": 66.11,
+          "subset_acc": 28.24,
+          "hamming_loss": 0.2361,
+          "macro_auc": 82.42,
+          "map": 72.03,
+          "threshold": 0.33,
+          "train_time_sec": 3.27,
+          "peak_mem_mb": 177.71
+        },
+        {
+          "micro_f1": 67.93,
+          "macro_f1": 65.98,
+          "subset_acc": 25.62,
+          "hamming_loss": 0.2422,
+          "macro_auc": 82.48,
+          "map": 72.63,
+          "threshold": 0.31,
+          "train_time_sec": 2.9,
+          "peak_mem_mb": 177.71
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 69.28,
+          "std": 0.89,
+          "values": [
+            69.74,
+            70.32,
+            69.37,
+            69.06,
+            67.93
+          ]
+        },
+        "macro_f1": {
+          "mean": 66.84,
+          "std": 0.84,
+          "values": [
+            67.35,
+            67.96,
+            66.79,
+            66.11,
+            65.98
+          ]
+        },
+        "subset_acc": {
+          "mean": 28.79,
+          "std": 3.37,
+          "values": [
+            33.04,
+            25.62,
+            31.44,
+            28.24,
+            25.62
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2285,
+          "std": 0.0115,
+          "values": [
+            0.2143,
+            0.2303,
+            0.2198,
+            0.2361,
+            0.2422
+          ]
+        },
+        "macro_auc": {
+          "mean": 82.97,
+          "std": 0.6,
+          "values": [
+            83.81,
+            83.38,
+            82.76,
+            82.42,
+            82.48
+          ]
+        },
+        "map": {
+          "mean": 73.1,
+          "std": 0.89,
+          "values": [
+            73.8,
+            74.21,
+            72.83,
+            72.03,
+            72.63
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.24,
+      "avg_peak_mem_mb": 177.71
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 70.265,
+      "runs": [
+        {
+          "micro_f1": 70.65,
+          "macro_f1": 67.16,
+          "subset_acc": 34.21,
+          "hamming_loss": 0.1985,
+          "macro_auc": 85.39,
+          "map": 74.14,
+          "threshold": 0.45,
+          "train_time_sec": 3.48,
+          "peak_mem_mb": 208.96
+        },
+        {
+          "micro_f1": 70.36,
+          "macro_f1": 67.57,
+          "subset_acc": 29.84,
+          "hamming_loss": 0.2148,
+          "macro_auc": 84.14,
+          "map": 74.43,
+          "threshold": 0.33,
+          "train_time_sec": 2.9,
+          "peak_mem_mb": 208.96
+        },
+        {
+          "micro_f1": 71.4,
+          "macro_f1": 68.88,
+          "subset_acc": 33.33,
+          "hamming_loss": 0.2122,
+          "macro_auc": 83.42,
+          "map": 72.83,
+          "threshold": 0.31,
+          "train_time_sec": 3.63,
+          "peak_mem_mb": 208.96
+        },
+        {
+          "micro_f1": 68.94,
+          "macro_f1": 66.37,
+          "subset_acc": 30.13,
+          "hamming_loss": 0.2277,
+          "macro_auc": 82.15,
+          "map": 72.03,
+          "threshold": 0.33,
+          "train_time_sec": 3.56,
+          "peak_mem_mb": 208.96
+        },
+        {
+          "micro_f1": 68.54,
+          "macro_f1": 66.54,
+          "subset_acc": 29.26,
+          "hamming_loss": 0.2376,
+          "macro_auc": 81.8,
+          "map": 71.52,
+          "threshold": 0.19,
+          "train_time_sec": 6.03,
+          "peak_mem_mb": 208.96
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 69.98,
+          "std": 1.2,
+          "values": [
+            70.65,
+            70.36,
+            71.4,
+            68.94,
+            68.54
+          ]
+        },
+        "macro_f1": {
+          "mean": 67.3,
+          "std": 1.0,
+          "values": [
+            67.16,
+            67.57,
+            68.88,
+            66.37,
+            66.54
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.35,
+          "std": 2.25,
+          "values": [
+            34.21,
+            29.84,
+            33.33,
+            30.13,
+            29.26
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2182,
+          "std": 0.015,
+          "values": [
+            0.1985,
+            0.2148,
+            0.2122,
+            0.2277,
+            0.2376
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.38,
+          "std": 1.47,
+          "values": [
+            85.39,
+            84.14,
+            83.42,
+            82.15,
+            81.8
+          ]
+        },
+        "map": {
+          "mean": 72.99,
+          "std": 1.28,
+          "values": [
+            74.14,
+            74.43,
+            72.83,
+            72.03,
+            71.52
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.92,
+      "avg_peak_mem_mb": 208.96
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 71.115,
+      "runs": [
+        {
+          "micro_f1": 71.48,
+          "macro_f1": 68.97,
+          "subset_acc": 30.13,
+          "hamming_loss": 0.216,
+          "macro_auc": 85.88,
+          "map": 74.68,
+          "threshold": 0.31,
+          "train_time_sec": 17.42,
+          "peak_mem_mb": 501.7
+        },
+        {
+          "micro_f1": 70.22,
+          "macro_f1": 67.98,
+          "subset_acc": 26.64,
+          "hamming_loss": 0.2291,
+          "macro_auc": 84.56,
+          "map": 74.67,
+          "threshold": 0.31,
+          "train_time_sec": 33.14,
+          "peak_mem_mb": 501.7
+        },
+        {
+          "micro_f1": 71.31,
+          "macro_f1": 68.62,
+          "subset_acc": 36.1,
+          "hamming_loss": 0.2029,
+          "macro_auc": 83.92,
+          "map": 74.01,
+          "threshold": 0.41,
+          "train_time_sec": 30.01,
+          "peak_mem_mb": 501.7
+        },
+        {
+          "micro_f1": 69.79,
+          "macro_f1": 67.17,
+          "subset_acc": 30.86,
+          "hamming_loss": 0.2274,
+          "macro_auc": 83.44,
+          "map": 73.13,
+          "threshold": 0.33,
+          "train_time_sec": 29.5,
+          "peak_mem_mb": 501.7
+        },
+        {
+          "micro_f1": 70.68,
+          "macro_f1": 67.85,
+          "subset_acc": 33.33,
+          "hamming_loss": 0.2082,
+          "macro_auc": 83.67,
+          "map": 74.35,
+          "threshold": 0.37,
+          "train_time_sec": 29.72,
+          "peak_mem_mb": 501.7
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 70.7,
+          "std": 0.71,
+          "values": [
+            71.48,
+            70.22,
+            71.31,
+            69.79,
+            70.68
+          ]
+        },
+        "macro_f1": {
+          "mean": 68.12,
+          "std": 0.7,
+          "values": [
+            68.97,
+            67.98,
+            68.62,
+            67.17,
+            67.85
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.41,
+          "std": 3.55,
+          "values": [
+            30.13,
+            26.64,
+            36.1,
+            30.86,
+            33.33
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.2167,
+          "std": 0.0115,
+          "values": [
+            0.216,
+            0.2291,
+            0.2029,
+            0.2274,
+            0.2082
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.29,
+          "std": 0.98,
+          "values": [
+            85.88,
+            84.56,
+            83.92,
+            83.44,
+            83.67
+          ]
+        },
+        "map": {
+          "mean": 74.17,
+          "std": 0.64,
+          "values": [
+            74.68,
+            74.67,
+            74.01,
+            73.13,
+            74.35
+          ]
+        }
+      },
+      "avg_train_time_sec": 27.96,
+      "avg_peak_mem_mb": 501.7
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "HGT",
+      "gain_micro_f1": -0.33,
+      "t_stat": -0.6322,
+      "p_value": 0.5615693272539516
+    }
+  },
+  "LastFM": {
+    "dataset_stats": {
+      "num_targets": 6218,
+      "num_nodes": 8105,
+      "num_edges": 210388,
+      "num_classes": 8,
+      "raw_num_classes": 9718,
+      "multi_label_ratio": 51.03,
+      "avg_labels_per_node": 1.96,
+      "type_counts": {
+        "Artist": 6218,
+        "User": 1887
+      },
+      "metapath_names": [
+        "A-U-A",
+        "A-A",
+        "A-U"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 5.265,
+        "stage1_peak_ram_mb": 69.68,
+        "stage2_time_sec": 4.389,
+        "stage2_peak_ram_mb": 99.63
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.145,
+      "runs": [
+        {
+          "micro_f1": 63.0,
+          "macro_f1": 61.21,
+          "subset_acc": 22.48,
+          "hamming_loss": 0.191,
+          "macro_auc": 83.43,
+          "map": 67.33,
+          "threshold": 0.35,
+          "train_time_sec": 7.67,
+          "peak_mem_mb": 98.15
+        },
+        {
+          "micro_f1": 62.92,
+          "macro_f1": 60.42,
+          "subset_acc": 23.55,
+          "hamming_loss": 0.1927,
+          "macro_auc": 83.13,
+          "map": 65.28,
+          "threshold": 0.35,
+          "train_time_sec": 7.81,
+          "peak_mem_mb": 98.15
+        },
+        {
+          "micro_f1": 61.33,
+          "macro_f1": 59.11,
+          "subset_acc": 20.34,
+          "hamming_loss": 0.2032,
+          "macro_auc": 82.72,
+          "map": 64.06,
+          "threshold": 0.33,
+          "train_time_sec": 7.7,
+          "peak_mem_mb": 98.15
+        },
+        {
+          "micro_f1": 62.51,
+          "macro_f1": 60.21,
+          "subset_acc": 22.06,
+          "hamming_loss": 0.1954,
+          "macro_auc": 83.37,
+          "map": 64.03,
+          "threshold": 0.35,
+          "train_time_sec": 7.64,
+          "peak_mem_mb": 98.15
+        },
+        {
+          "micro_f1": 63.79,
+          "macro_f1": 62.18,
+          "subset_acc": 21.95,
+          "hamming_loss": 0.193,
+          "macro_auc": 83.53,
+          "map": 66.17,
+          "threshold": 0.37,
+          "train_time_sec": 6.27,
+          "peak_mem_mb": 98.15
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 62.71,
+          "std": 0.9,
+          "values": [
+            63.0,
+            62.92,
+            61.33,
+            62.51,
+            63.79
+          ]
+        },
+        "macro_f1": {
+          "mean": 60.63,
+          "std": 1.15,
+          "values": [
+            61.21,
+            60.42,
+            59.11,
+            60.21,
+            62.18
+          ]
+        },
+        "subset_acc": {
+          "mean": 22.08,
+          "std": 1.16,
+          "values": [
+            22.48,
+            23.55,
+            20.34,
+            22.06,
+            21.95
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1951,
+          "std": 0.0048,
+          "values": [
+            0.191,
+            0.1927,
+            0.2032,
+            0.1954,
+            0.193
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.24,
+          "std": 0.32,
+          "values": [
+            83.43,
+            83.13,
+            82.72,
+            83.37,
+            83.53
+          ]
+        },
+        "map": {
+          "mean": 65.37,
+          "std": 1.41,
+          "values": [
+            67.33,
+            65.28,
+            64.06,
+            64.03,
+            66.17
+          ]
+        }
+      },
+      "avg_train_time_sec": 7.42,
+      "avg_peak_mem_mb": 98.15
+    },
+    "GAT": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.28,
+      "runs": [
+        {
+          "micro_f1": 62.49,
+          "macro_f1": 60.36,
+          "subset_acc": 23.98,
+          "hamming_loss": 0.1834,
+          "macro_auc": 83.88,
+          "map": 66.44,
+          "threshold": 0.39,
+          "train_time_sec": 11.2,
+          "peak_mem_mb": 403.76
+        },
+        {
+          "micro_f1": 61.99,
+          "macro_f1": 59.81,
+          "subset_acc": 19.06,
+          "hamming_loss": 0.2112,
+          "macro_auc": 83.35,
+          "map": 63.86,
+          "threshold": 0.29,
+          "train_time_sec": 10.74,
+          "peak_mem_mb": 403.76
+        },
+        {
+          "micro_f1": 60.99,
+          "macro_f1": 58.75,
+          "subset_acc": 20.88,
+          "hamming_loss": 0.201,
+          "macro_auc": 83.03,
+          "map": 63.23,
+          "threshold": 0.33,
+          "train_time_sec": 10.18,
+          "peak_mem_mb": 403.76
+        },
+        {
+          "micro_f1": 61.99,
+          "macro_f1": 59.65,
+          "subset_acc": 19.49,
+          "hamming_loss": 0.2014,
+          "macro_auc": 83.69,
+          "map": 62.8,
+          "threshold": 0.31,
+          "train_time_sec": 11.06,
+          "peak_mem_mb": 403.76
+        },
+        {
+          "micro_f1": 63.64,
+          "macro_f1": 61.44,
+          "subset_acc": 22.27,
+          "hamming_loss": 0.1878,
+          "macro_auc": 83.92,
+          "map": 65.75,
+          "threshold": 0.35,
+          "train_time_sec": 11.1,
+          "peak_mem_mb": 403.76
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 62.22,
+          "std": 0.96,
+          "values": [
+            62.49,
+            61.99,
+            60.99,
+            61.99,
+            63.64
+          ]
+        },
+        "macro_f1": {
+          "mean": 60.0,
+          "std": 0.99,
+          "values": [
+            60.36,
+            59.81,
+            58.75,
+            59.65,
+            61.44
+          ]
+        },
+        "subset_acc": {
+          "mean": 21.14,
+          "std": 2.03,
+          "values": [
+            23.98,
+            19.06,
+            20.88,
+            19.49,
+            22.27
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.197,
+          "std": 0.0113,
+          "values": [
+            0.1834,
+            0.2112,
+            0.201,
+            0.2014,
+            0.1878
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.57,
+          "std": 0.38,
+          "values": [
+            83.88,
+            83.35,
+            83.03,
+            83.69,
+            83.92
+          ]
+        },
+        "map": {
+          "mean": 64.42,
+          "std": 1.6,
+          "values": [
+            66.44,
+            63.86,
+            63.23,
+            62.8,
+            65.75
+          ]
+        }
+      },
+      "avg_train_time_sec": 10.86,
+      "avg_peak_mem_mb": 403.76
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 62.97,
+      "runs": [
+        {
+          "micro_f1": 61.77,
+          "macro_f1": 59.26,
+          "subset_acc": 20.88,
+          "hamming_loss": 0.1937,
+          "macro_auc": 82.4,
+          "map": 65.79,
+          "threshold": 0.35,
+          "train_time_sec": 3.16,
+          "peak_mem_mb": 102.61
+        },
+        {
+          "micro_f1": 60.72,
+          "macro_f1": 57.52,
+          "subset_acc": 22.59,
+          "hamming_loss": 0.1891,
+          "macro_auc": 82.41,
+          "map": 64.05,
+          "threshold": 0.39,
+          "train_time_sec": 5.3,
+          "peak_mem_mb": 102.61
+        },
+        {
+          "micro_f1": 61.08,
+          "macro_f1": 58.09,
+          "subset_acc": 16.49,
+          "hamming_loss": 0.2133,
+          "macro_auc": 81.21,
+          "map": 62.41,
+          "threshold": 0.27,
+          "train_time_sec": 7.64,
+          "peak_mem_mb": 102.61
+        },
+        {
+          "micro_f1": 60.73,
+          "macro_f1": 57.16,
+          "subset_acc": 23.34,
+          "hamming_loss": 0.1883,
+          "macro_auc": 83.09,
+          "map": 64.83,
+          "threshold": 0.37,
+          "train_time_sec": 7.3,
+          "peak_mem_mb": 102.61
+        },
+        {
+          "micro_f1": 62.69,
+          "macro_f1": 60.08,
+          "subset_acc": 19.59,
+          "hamming_loss": 0.1991,
+          "macro_auc": 82.65,
+          "map": 65.8,
+          "threshold": 0.33,
+          "train_time_sec": 7.34,
+          "peak_mem_mb": 102.61
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 61.4,
+          "std": 0.84,
+          "values": [
+            61.77,
+            60.72,
+            61.08,
+            60.73,
+            62.69
+          ]
+        },
+        "macro_f1": {
+          "mean": 58.42,
+          "std": 1.22,
+          "values": [
+            59.26,
+            57.52,
+            58.09,
+            57.16,
+            60.08
+          ]
+        },
+        "subset_acc": {
+          "mean": 20.58,
+          "std": 2.71,
+          "values": [
+            20.88,
+            22.59,
+            16.49,
+            23.34,
+            19.59
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1967,
+          "std": 0.0102,
+          "values": [
+            0.1937,
+            0.1891,
+            0.2133,
+            0.1883,
+            0.1991
+          ]
+        },
+        "macro_auc": {
+          "mean": 82.35,
+          "std": 0.7,
+          "values": [
+            82.4,
+            82.41,
+            81.21,
+            83.09,
+            82.65
+          ]
+        },
+        "map": {
+          "mean": 64.58,
+          "std": 1.41,
+          "values": [
+            65.79,
+            64.05,
+            62.41,
+            64.83,
+            65.8
+          ]
+        }
+      },
+      "avg_train_time_sec": 6.15,
+      "avg_peak_mem_mb": 102.61
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.28,
+      "runs": [
+        {
+          "micro_f1": 63.27,
+          "macro_f1": 61.6,
+          "subset_acc": 23.34,
+          "hamming_loss": 0.1852,
+          "macro_auc": 83.97,
+          "map": 67.95,
+          "threshold": 0.37,
+          "train_time_sec": 8.02,
+          "peak_mem_mb": 107.49
+        },
+        {
+          "micro_f1": 63.09,
+          "macro_f1": 61.04,
+          "subset_acc": 21.2,
+          "hamming_loss": 0.1926,
+          "macro_auc": 84.21,
+          "map": 67.19,
+          "threshold": 0.33,
+          "train_time_sec": 6.51,
+          "peak_mem_mb": 107.49
+        },
+        {
+          "micro_f1": 61.73,
+          "macro_f1": 59.52,
+          "subset_acc": 21.63,
+          "hamming_loss": 0.19,
+          "macro_auc": 83.15,
+          "map": 65.08,
+          "threshold": 0.37,
+          "train_time_sec": 7.85,
+          "peak_mem_mb": 107.49
+        },
+        {
+          "micro_f1": 63.01,
+          "macro_f1": 61.38,
+          "subset_acc": 22.38,
+          "hamming_loss": 0.1957,
+          "macro_auc": 84.25,
+          "map": 66.09,
+          "threshold": 0.31,
+          "train_time_sec": 7.82,
+          "peak_mem_mb": 107.49
+        },
+        {
+          "micro_f1": 64.54,
+          "macro_f1": 63.02,
+          "subset_acc": 22.38,
+          "hamming_loss": 0.1875,
+          "macro_auc": 84.27,
+          "map": 68.17,
+          "threshold": 0.35,
+          "train_time_sec": 6.93,
+          "peak_mem_mb": 107.49
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.13,
+          "std": 1.0,
+          "values": [
+            63.27,
+            63.09,
+            61.73,
+            63.01,
+            64.54
+          ]
+        },
+        "macro_f1": {
+          "mean": 61.31,
+          "std": 1.25,
+          "values": [
+            61.6,
+            61.04,
+            59.52,
+            61.38,
+            63.02
+          ]
+        },
+        "subset_acc": {
+          "mean": 22.19,
+          "std": 0.82,
+          "values": [
+            23.34,
+            21.2,
+            21.63,
+            22.38,
+            22.38
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1902,
+          "std": 0.0041,
+          "values": [
+            0.1852,
+            0.1926,
+            0.19,
+            0.1957,
+            0.1875
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.97,
+          "std": 0.47,
+          "values": [
+            83.97,
+            84.21,
+            83.15,
+            84.25,
+            84.27
+          ]
+        },
+        "map": {
+          "mean": 66.9,
+          "std": 1.3,
+          "values": [
+            67.95,
+            67.19,
+            65.08,
+            66.09,
+            68.17
+          ]
+        }
+      },
+      "avg_train_time_sec": 7.43,
+      "avg_peak_mem_mb": 107.49
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.495,
+      "runs": [
+        {
+          "micro_f1": 63.17,
+          "macro_f1": 61.33,
+          "subset_acc": 22.48,
+          "hamming_loss": 0.1823,
+          "macro_auc": 84.38,
+          "map": 68.11,
+          "threshold": 0.35,
+          "train_time_sec": 32.19,
+          "peak_mem_mb": 420.25
+        },
+        {
+          "micro_f1": 63.25,
+          "macro_f1": 61.04,
+          "subset_acc": 20.66,
+          "hamming_loss": 0.1958,
+          "macro_auc": 83.6,
+          "map": 66.84,
+          "threshold": 0.31,
+          "train_time_sec": 26.72,
+          "peak_mem_mb": 420.25
+        },
+        {
+          "micro_f1": 62.39,
+          "macro_f1": 60.38,
+          "subset_acc": 21.2,
+          "hamming_loss": 0.189,
+          "macro_auc": 83.33,
+          "map": 65.41,
+          "threshold": 0.33,
+          "train_time_sec": 32.45,
+          "peak_mem_mb": 420.25
+        },
+        {
+          "micro_f1": 62.44,
+          "macro_f1": 60.41,
+          "subset_acc": 19.91,
+          "hamming_loss": 0.2005,
+          "macro_auc": 84.03,
+          "map": 65.8,
+          "threshold": 0.29,
+          "train_time_sec": 27.2,
+          "peak_mem_mb": 420.25
+        },
+        {
+          "micro_f1": 64.62,
+          "macro_f1": 62.91,
+          "subset_acc": 19.49,
+          "hamming_loss": 0.1929,
+          "macro_auc": 84.5,
+          "map": 67.93,
+          "threshold": 0.31,
+          "train_time_sec": 32.62,
+          "peak_mem_mb": 420.25
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.17,
+          "std": 0.9,
+          "values": [
+            63.17,
+            63.25,
+            62.39,
+            62.44,
+            64.62
+          ]
+        },
+        "macro_f1": {
+          "mean": 61.21,
+          "std": 1.03,
+          "values": [
+            61.33,
+            61.04,
+            60.38,
+            60.41,
+            62.91
+          ]
+        },
+        "subset_acc": {
+          "mean": 20.75,
+          "std": 1.17,
+          "values": [
+            22.48,
+            20.66,
+            21.2,
+            19.91,
+            19.49
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1921,
+          "std": 0.0069,
+          "values": [
+            0.1823,
+            0.1958,
+            0.189,
+            0.2005,
+            0.1929
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.97,
+          "std": 0.5,
+          "values": [
+            84.38,
+            83.6,
+            83.33,
+            84.03,
+            84.5
+          ]
+        },
+        "map": {
+          "mean": 66.82,
+          "std": 1.22,
+          "values": [
+            68.11,
+            66.84,
+            65.41,
+            65.8,
+            67.93
+          ]
+        }
+      },
+      "avg_train_time_sec": 30.24,
+      "avg_peak_mem_mb": 420.25
+    },
+    "Simple-HGN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 62.67,
+      "runs": [
+        {
+          "micro_f1": 61.96,
+          "macro_f1": 59.9,
+          "subset_acc": 18.42,
+          "hamming_loss": 0.207,
+          "macro_auc": 81.74,
+          "map": 63.0,
+          "threshold": 0.31,
+          "train_time_sec": 16.69,
+          "peak_mem_mb": 674.98
+        },
+        {
+          "micro_f1": 62.19,
+          "macro_f1": 59.13,
+          "subset_acc": 18.31,
+          "hamming_loss": 0.2036,
+          "macro_auc": 82.32,
+          "map": 64.13,
+          "threshold": 0.31,
+          "train_time_sec": 18.96,
+          "peak_mem_mb": 675.06
+        },
+        {
+          "micro_f1": 61.14,
+          "macro_f1": 58.26,
+          "subset_acc": 19.16,
+          "hamming_loss": 0.2053,
+          "macro_auc": 81.37,
+          "map": 62.22,
+          "threshold": 0.31,
+          "train_time_sec": 19.08,
+          "peak_mem_mb": 675.06
+        },
+        {
+          "micro_f1": 60.63,
+          "macro_f1": 57.44,
+          "subset_acc": 21.2,
+          "hamming_loss": 0.1914,
+          "macro_auc": 81.92,
+          "map": 63.85,
+          "threshold": 0.37,
+          "train_time_sec": 19.21,
+          "peak_mem_mb": 675.06
+        },
+        {
+          "micro_f1": 62.47,
+          "macro_f1": 59.65,
+          "subset_acc": 17.56,
+          "hamming_loss": 0.2025,
+          "macro_auc": 81.62,
+          "map": 64.02,
+          "threshold": 0.33,
+          "train_time_sec": 17.38,
+          "peak_mem_mb": 675.06
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 61.68,
+          "std": 0.77,
+          "values": [
+            61.96,
+            62.19,
+            61.14,
+            60.63,
+            62.47
+          ]
+        },
+        "macro_f1": {
+          "mean": 58.88,
+          "std": 1.02,
+          "values": [
+            59.9,
+            59.13,
+            58.26,
+            57.44,
+            59.65
+          ]
+        },
+        "subset_acc": {
+          "mean": 18.93,
+          "std": 1.39,
+          "values": [
+            18.42,
+            18.31,
+            19.16,
+            21.2,
+            17.56
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.202,
+          "std": 0.0061,
+          "values": [
+            0.207,
+            0.2036,
+            0.2053,
+            0.1914,
+            0.2025
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.79,
+          "std": 0.36,
+          "values": [
+            81.74,
+            82.32,
+            81.37,
+            81.92,
+            81.62
+          ]
+        },
+        "map": {
+          "mean": 63.44,
+          "std": 0.82,
+          "values": [
+            63.0,
+            64.13,
+            62.22,
+            63.85,
+            64.02
+          ]
+        }
+      },
+      "avg_train_time_sec": 18.26,
+      "avg_peak_mem_mb": 675.04
+    },
+    "HGT": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.63,
+      "runs": [
+        {
+          "micro_f1": 62.33,
+          "macro_f1": 60.22,
+          "subset_acc": 24.3,
+          "hamming_loss": 0.1805,
+          "macro_auc": 83.99,
+          "map": 67.25,
+          "threshold": 0.43,
+          "train_time_sec": 17.73,
+          "peak_mem_mb": 1094.8
+        },
+        {
+          "micro_f1": 62.18,
+          "macro_f1": 59.52,
+          "subset_acc": 23.55,
+          "hamming_loss": 0.1835,
+          "macro_auc": 84.07,
+          "map": 66.51,
+          "threshold": 0.45,
+          "train_time_sec": 18.41,
+          "peak_mem_mb": 1092.63
+        },
+        {
+          "micro_f1": 62.5,
+          "macro_f1": 60.68,
+          "subset_acc": 17.56,
+          "hamming_loss": 0.2054,
+          "macro_auc": 83.66,
+          "map": 65.15,
+          "threshold": 0.27,
+          "train_time_sec": 19.18,
+          "peak_mem_mb": 1092.63
+        },
+        {
+          "micro_f1": 62.73,
+          "macro_f1": 60.65,
+          "subset_acc": 24.84,
+          "hamming_loss": 0.1851,
+          "macro_auc": 84.16,
+          "map": 65.29,
+          "threshold": 0.37,
+          "train_time_sec": 27.05,
+          "peak_mem_mb": 1092.63
+        },
+        {
+          "micro_f1": 65.4,
+          "macro_f1": 63.71,
+          "subset_acc": 22.91,
+          "hamming_loss": 0.1847,
+          "macro_auc": 84.69,
+          "map": 68.09,
+          "threshold": 0.35,
+          "train_time_sec": 26.63,
+          "peak_mem_mb": 1092.63
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.03,
+          "std": 1.34,
+          "values": [
+            62.33,
+            62.18,
+            62.5,
+            62.73,
+            65.4
+          ]
+        },
+        "macro_f1": {
+          "mean": 60.96,
+          "std": 1.61,
+          "values": [
+            60.22,
+            59.52,
+            60.68,
+            60.65,
+            63.71
+          ]
+        },
+        "subset_acc": {
+          "mean": 22.63,
+          "std": 2.93,
+          "values": [
+            24.3,
+            23.55,
+            17.56,
+            24.84,
+            22.91
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1878,
+          "std": 0.01,
+          "values": [
+            0.1805,
+            0.1835,
+            0.2054,
+            0.1851,
+            0.1847
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.11,
+          "std": 0.37,
+          "values": [
+            83.99,
+            84.07,
+            83.66,
+            84.16,
+            84.69
+          ]
+        },
+        "map": {
+          "mean": 66.46,
+          "std": 1.26,
+          "values": [
+            67.25,
+            66.51,
+            65.15,
+            65.29,
+            68.09
+          ]
+        }
+      },
+      "avg_train_time_sec": 21.8,
+      "avg_peak_mem_mb": 1093.06
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.69,
+      "runs": [
+        {
+          "micro_f1": 62.99,
+          "macro_f1": 61.37,
+          "subset_acc": 21.73,
+          "hamming_loss": 0.1904,
+          "macro_auc": 84.36,
+          "map": 68.85,
+          "threshold": 0.31,
+          "train_time_sec": 4.88,
+          "peak_mem_mb": 141.06
+        },
+        {
+          "micro_f1": 61.84,
+          "macro_f1": 59.21,
+          "subset_acc": 23.98,
+          "hamming_loss": 0.1827,
+          "macro_auc": 83.83,
+          "map": 67.28,
+          "threshold": 0.41,
+          "train_time_sec": 5.26,
+          "peak_mem_mb": 141.06
+        },
+        {
+          "micro_f1": 62.15,
+          "macro_f1": 60.12,
+          "subset_acc": 19.91,
+          "hamming_loss": 0.1989,
+          "macro_auc": 83.5,
+          "map": 65.97,
+          "threshold": 0.29,
+          "train_time_sec": 6.49,
+          "peak_mem_mb": 141.06
+        },
+        {
+          "micro_f1": 62.82,
+          "macro_f1": 60.91,
+          "subset_acc": 25.48,
+          "hamming_loss": 0.1828,
+          "macro_auc": 84.17,
+          "map": 66.59,
+          "threshold": 0.37,
+          "train_time_sec": 5.58,
+          "peak_mem_mb": 141.06
+        },
+        {
+          "micro_f1": 64.09,
+          "macro_f1": 62.55,
+          "subset_acc": 21.41,
+          "hamming_loss": 0.1902,
+          "macro_auc": 84.27,
+          "map": 68.66,
+          "threshold": 0.33,
+          "train_time_sec": 5.09,
+          "peak_mem_mb": 141.06
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 62.78,
+          "std": 0.87,
+          "values": [
+            62.99,
+            61.84,
+            62.15,
+            62.82,
+            64.09
+          ]
+        },
+        "macro_f1": {
+          "mean": 60.83,
+          "std": 1.26,
+          "values": [
+            61.37,
+            59.21,
+            60.12,
+            60.91,
+            62.55
+          ]
+        },
+        "subset_acc": {
+          "mean": 22.5,
+          "std": 2.21,
+          "values": [
+            21.73,
+            23.98,
+            19.91,
+            25.48,
+            21.41
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.189,
+          "std": 0.0067,
+          "values": [
+            0.1904,
+            0.1827,
+            0.1989,
+            0.1828,
+            0.1902
+          ]
+        },
+        "macro_auc": {
+          "mean": 84.03,
+          "std": 0.36,
+          "values": [
+            84.36,
+            83.83,
+            83.5,
+            84.17,
+            84.27
+          ]
+        },
+        "map": {
+          "mean": 67.47,
+          "std": 1.26,
+          "values": [
+            68.85,
+            67.28,
+            65.97,
+            66.59,
+            68.66
+          ]
+        }
+      },
+      "avg_train_time_sec": 5.46,
+      "avg_peak_mem_mb": 141.06
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.3,
+      "runs": [
+        {
+          "micro_f1": 62.8,
+          "macro_f1": 61.48,
+          "subset_acc": 21.41,
+          "hamming_loss": 0.1973,
+          "macro_auc": 83.92,
+          "map": 68.65,
+          "threshold": 0.31,
+          "train_time_sec": 7.74,
+          "peak_mem_mb": 136.99
+        },
+        {
+          "micro_f1": 63.15,
+          "macro_f1": 61.29,
+          "subset_acc": 21.41,
+          "hamming_loss": 0.1993,
+          "macro_auc": 83.79,
+          "map": 67.24,
+          "threshold": 0.29,
+          "train_time_sec": 5.44,
+          "peak_mem_mb": 136.99
+        },
+        {
+          "micro_f1": 62.05,
+          "macro_f1": 60.23,
+          "subset_acc": 21.73,
+          "hamming_loss": 0.1922,
+          "macro_auc": 83.04,
+          "map": 65.2,
+          "threshold": 0.33,
+          "train_time_sec": 5.18,
+          "peak_mem_mb": 136.99
+        },
+        {
+          "micro_f1": 62.58,
+          "macro_f1": 60.77,
+          "subset_acc": 25.27,
+          "hamming_loss": 0.1864,
+          "macro_auc": 84.11,
+          "map": 66.46,
+          "threshold": 0.35,
+          "train_time_sec": 5.73,
+          "peak_mem_mb": 136.99
+        },
+        {
+          "micro_f1": 64.4,
+          "macro_f1": 62.78,
+          "subset_acc": 22.81,
+          "hamming_loss": 0.1823,
+          "macro_auc": 84.48,
+          "map": 68.93,
+          "threshold": 0.35,
+          "train_time_sec": 4.69,
+          "peak_mem_mb": 136.99
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.0,
+          "std": 0.88,
+          "values": [
+            62.8,
+            63.15,
+            62.05,
+            62.58,
+            64.4
+          ]
+        },
+        "macro_f1": {
+          "mean": 61.31,
+          "std": 0.96,
+          "values": [
+            61.48,
+            61.29,
+            60.23,
+            60.77,
+            62.78
+          ]
+        },
+        "subset_acc": {
+          "mean": 22.53,
+          "std": 1.64,
+          "values": [
+            21.41,
+            21.41,
+            21.73,
+            25.27,
+            22.81
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1915,
+          "std": 0.0072,
+          "values": [
+            0.1973,
+            0.1993,
+            0.1922,
+            0.1864,
+            0.1823
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.87,
+          "std": 0.53,
+          "values": [
+            83.92,
+            83.79,
+            83.04,
+            84.11,
+            84.48
+          ]
+        },
+        "map": {
+          "mean": 67.3,
+          "std": 1.55,
+          "values": [
+            68.65,
+            67.24,
+            65.2,
+            66.46,
+            68.93
+          ]
+        }
+      },
+      "avg_train_time_sec": 5.76,
+      "avg_peak_mem_mb": 136.99
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.74,
+      "runs": [
+        {
+          "micro_f1": 63.39,
+          "macro_f1": 61.93,
+          "subset_acc": 22.06,
+          "hamming_loss": 0.1892,
+          "macro_auc": 83.79,
+          "map": 67.59,
+          "threshold": 0.31,
+          "train_time_sec": 63.14,
+          "peak_mem_mb": 478.19
+        },
+        {
+          "micro_f1": 63.53,
+          "macro_f1": 60.98,
+          "subset_acc": 21.63,
+          "hamming_loss": 0.1868,
+          "macro_auc": 84.02,
+          "map": 66.94,
+          "threshold": 0.37,
+          "train_time_sec": 53.88,
+          "peak_mem_mb": 478.19
+        },
+        {
+          "micro_f1": 60.78,
+          "macro_f1": 59.07,
+          "subset_acc": 17.24,
+          "hamming_loss": 0.2157,
+          "macro_auc": 83.16,
+          "map": 64.23,
+          "threshold": 0.29,
+          "train_time_sec": 52.93,
+          "peak_mem_mb": 478.19
+        },
+        {
+          "micro_f1": 62.82,
+          "macro_f1": 60.92,
+          "subset_acc": 22.7,
+          "hamming_loss": 0.1941,
+          "macro_auc": 83.92,
+          "map": 65.73,
+          "threshold": 0.37,
+          "train_time_sec": 58.22,
+          "peak_mem_mb": 478.19
+        },
+        {
+          "micro_f1": 64.4,
+          "macro_f1": 62.92,
+          "subset_acc": 21.2,
+          "hamming_loss": 0.1919,
+          "macro_auc": 84.38,
+          "map": 68.26,
+          "threshold": 0.35,
+          "train_time_sec": 52.98,
+          "peak_mem_mb": 478.19
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 62.98,
+          "std": 1.36,
+          "values": [
+            63.39,
+            63.53,
+            60.78,
+            62.82,
+            64.4
+          ]
+        },
+        "macro_f1": {
+          "mean": 61.16,
+          "std": 1.43,
+          "values": [
+            61.93,
+            60.98,
+            59.07,
+            60.92,
+            62.92
+          ]
+        },
+        "subset_acc": {
+          "mean": 20.97,
+          "std": 2.16,
+          "values": [
+            22.06,
+            21.63,
+            17.24,
+            22.7,
+            21.2
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1955,
+          "std": 0.0116,
+          "values": [
+            0.1892,
+            0.1868,
+            0.2157,
+            0.1941,
+            0.1919
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.85,
+          "std": 0.45,
+          "values": [
+            83.79,
+            84.02,
+            83.16,
+            83.92,
+            84.38
+          ]
+        },
+        "map": {
+          "mean": 66.55,
+          "std": 1.6,
+          "values": [
+            67.59,
+            66.94,
+            64.23,
+            65.73,
+            68.26
+          ]
+        }
+      },
+      "avg_train_time_sec": 56.23,
+      "avg_peak_mem_mb": 478.19
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "HAN",
+      "gain_micro_f1": -0.19,
+      "t_stat": -0.5142,
+      "p_value": 0.6342465972979572
+    }
+  },
+  "Movielens": {
+    "dataset_stats": {
+      "num_targets": 1542,
+      "num_nodes": 2485,
+      "num_edges": 247772,
+      "num_classes": 8,
+      "raw_num_classes": 18,
+      "multi_label_ratio": 42.67,
+      "avg_labels_per_node": 1.52,
+      "type_counts": {
+        "Movie": 1542,
+        "User": 943
+      },
+      "metapath_names": [
+        "M-U-M",
+        "M-M",
+        "M-U"
+      ],
+      "profiling_stage1_2": {
+        "stage1_time_sec": 1.466,
+        "stage1_peak_ram_mb": 24.11,
+        "stage2_time_sec": 1.223,
+        "stage2_peak_ram_mb": 40.36
+      }
+    },
+    "GCN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 60.685,
+      "runs": [
+        {
+          "micro_f1": 59.56,
+          "macro_f1": 45.99,
+          "subset_acc": 25.43,
+          "hamming_loss": 0.1697,
+          "macro_auc": 81.12,
+          "map": 54.47,
+          "threshold": 0.29,
+          "train_time_sec": 6.9,
+          "peak_mem_mb": 67.31
+        },
+        {
+          "micro_f1": 59.17,
+          "macro_f1": 43.89,
+          "subset_acc": 32.76,
+          "hamming_loss": 0.1546,
+          "macro_auc": 80.67,
+          "map": 54.81,
+          "threshold": 0.35,
+          "train_time_sec": 3.77,
+          "peak_mem_mb": 67.31
+        },
+        {
+          "micro_f1": 63.97,
+          "macro_f1": 48.6,
+          "subset_acc": 37.93,
+          "hamming_loss": 0.1342,
+          "macro_auc": 78.55,
+          "map": 54.76,
+          "threshold": 0.39,
+          "train_time_sec": 3.13,
+          "peak_mem_mb": 67.31
+        },
+        {
+          "micro_f1": 58.95,
+          "macro_f1": 49.22,
+          "subset_acc": 25.86,
+          "hamming_loss": 0.1643,
+          "macro_auc": 81.27,
+          "map": 56.35,
+          "threshold": 0.33,
+          "train_time_sec": 2.7,
+          "peak_mem_mb": 67.31
+        },
+        {
+          "micro_f1": 62.1,
+          "macro_f1": 47.43,
+          "subset_acc": 32.33,
+          "hamming_loss": 0.146,
+          "macro_auc": 78.82,
+          "map": 52.02,
+          "threshold": 0.37,
+          "train_time_sec": 2.75,
+          "peak_mem_mb": 67.31
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 60.75,
+          "std": 2.2,
+          "values": [
+            59.56,
+            59.17,
+            63.97,
+            58.95,
+            62.1
+          ]
+        },
+        "macro_f1": {
+          "mean": 47.03,
+          "std": 2.14,
+          "values": [
+            45.99,
+            43.89,
+            48.6,
+            49.22,
+            47.43
+          ]
+        },
+        "subset_acc": {
+          "mean": 30.86,
+          "std": 5.25,
+          "values": [
+            25.43,
+            32.76,
+            37.93,
+            25.86,
+            32.33
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1538,
+          "std": 0.0142,
+          "values": [
+            0.1697,
+            0.1546,
+            0.1342,
+            0.1643,
+            0.146
+          ]
+        },
+        "macro_auc": {
+          "mean": 80.09,
+          "std": 1.3,
+          "values": [
+            81.12,
+            80.67,
+            78.55,
+            81.27,
+            78.82
+          ]
+        },
+        "map": {
+          "mean": 54.48,
+          "std": 1.56,
+          "values": [
+            54.47,
+            54.81,
+            54.76,
+            56.35,
+            52.02
+          ]
+        }
+      },
+      "avg_train_time_sec": 3.85,
+      "avg_peak_mem_mb": 67.31
+    },
+    "GAT": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.45,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 62.58,
+      "runs": [
+        {
+          "micro_f1": 61.16,
+          "macro_f1": 50.91,
+          "subset_acc": 24.57,
+          "hamming_loss": 0.1697,
+          "macro_auc": 81.76,
+          "map": 56.84,
+          "threshold": 0.27,
+          "train_time_sec": 9.98,
+          "peak_mem_mb": 149.5
+        },
+        {
+          "micro_f1": 64.71,
+          "macro_f1": 54.67,
+          "subset_acc": 35.78,
+          "hamming_loss": 0.1428,
+          "macro_auc": 81.63,
+          "map": 58.83,
+          "threshold": 0.27,
+          "train_time_sec": 12.23,
+          "peak_mem_mb": 149.5
+        },
+        {
+          "micro_f1": 64.63,
+          "macro_f1": 51.86,
+          "subset_acc": 34.05,
+          "hamming_loss": 0.1374,
+          "macro_auc": 81.82,
+          "map": 56.23,
+          "threshold": 0.35,
+          "train_time_sec": 11.29,
+          "peak_mem_mb": 149.5
+        },
+        {
+          "micro_f1": 59.42,
+          "macro_f1": 43.45,
+          "subset_acc": 33.62,
+          "hamming_loss": 0.1509,
+          "macro_auc": 81.85,
+          "map": 54.4,
+          "threshold": 0.35,
+          "train_time_sec": 13.42,
+          "peak_mem_mb": 149.5
+        },
+        {
+          "micro_f1": 62.12,
+          "macro_f1": 53.25,
+          "subset_acc": 30.17,
+          "hamming_loss": 0.1557,
+          "macro_auc": 80.94,
+          "map": 54.66,
+          "threshold": 0.33,
+          "train_time_sec": 14.07,
+          "peak_mem_mb": 149.5
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 62.41,
+          "std": 2.28,
+          "values": [
+            61.16,
+            64.71,
+            64.63,
+            59.42,
+            62.12
+          ]
+        },
+        "macro_f1": {
+          "mean": 50.83,
+          "std": 4.36,
+          "values": [
+            50.91,
+            54.67,
+            51.86,
+            43.45,
+            53.25
+          ]
+        },
+        "subset_acc": {
+          "mean": 31.64,
+          "std": 4.44,
+          "values": [
+            24.57,
+            35.78,
+            34.05,
+            33.62,
+            30.17
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1513,
+          "std": 0.0125,
+          "values": [
+            0.1697,
+            0.1428,
+            0.1374,
+            0.1509,
+            0.1557
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.6,
+          "std": 0.38,
+          "values": [
+            81.76,
+            81.63,
+            81.82,
+            81.85,
+            80.94
+          ]
+        },
+        "map": {
+          "mean": 56.19,
+          "std": 1.8,
+          "values": [
+            56.84,
+            58.83,
+            56.23,
+            54.4,
+            54.66
+          ]
+        }
+      },
+      "avg_train_time_sec": 12.2,
+      "avg_peak_mem_mb": 149.5
+    },
+    "ML-GCN": {
+      "selected_config": {
+        "lr": 0.005,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 59.035,
+      "runs": [
+        {
+          "micro_f1": 60.87,
+          "macro_f1": 51.35,
+          "subset_acc": 29.74,
+          "hamming_loss": 0.16,
+          "macro_auc": 80.64,
+          "map": 52.82,
+          "threshold": 0.29,
+          "train_time_sec": 7.0,
+          "peak_mem_mb": 69.03
+        },
+        {
+          "micro_f1": 60.72,
+          "macro_f1": 51.02,
+          "subset_acc": 28.88,
+          "hamming_loss": 0.1708,
+          "macro_auc": 79.61,
+          "map": 54.01,
+          "threshold": 0.29,
+          "train_time_sec": 7.06,
+          "peak_mem_mb": 69.03
+        },
+        {
+          "micro_f1": 59.83,
+          "macro_f1": 46.94,
+          "subset_acc": 31.9,
+          "hamming_loss": 0.1541,
+          "macro_auc": 80.67,
+          "map": 57.42,
+          "threshold": 0.35,
+          "train_time_sec": 7.07,
+          "peak_mem_mb": 69.03
+        },
+        {
+          "micro_f1": 59.7,
+          "macro_f1": 50.28,
+          "subset_acc": 23.28,
+          "hamming_loss": 0.1724,
+          "macro_auc": 80.86,
+          "map": 52.34,
+          "threshold": 0.27,
+          "train_time_sec": 5.71,
+          "peak_mem_mb": 69.03
+        },
+        {
+          "micro_f1": 62.64,
+          "macro_f1": 54.37,
+          "subset_acc": 29.74,
+          "hamming_loss": 0.1633,
+          "macro_auc": 81.65,
+          "map": 53.23,
+          "threshold": 0.25,
+          "train_time_sec": 7.03,
+          "peak_mem_mb": 69.03
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 60.75,
+          "std": 1.18,
+          "values": [
+            60.87,
+            60.72,
+            59.83,
+            59.7,
+            62.64
+          ]
+        },
+        "macro_f1": {
+          "mean": 50.79,
+          "std": 2.66,
+          "values": [
+            51.35,
+            51.02,
+            46.94,
+            50.28,
+            54.37
+          ]
+        },
+        "subset_acc": {
+          "mean": 28.71,
+          "std": 3.23,
+          "values": [
+            29.74,
+            28.88,
+            31.9,
+            23.28,
+            29.74
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1641,
+          "std": 0.0076,
+          "values": [
+            0.16,
+            0.1708,
+            0.1541,
+            0.1724,
+            0.1633
+          ]
+        },
+        "macro_auc": {
+          "mean": 80.69,
+          "std": 0.73,
+          "values": [
+            80.64,
+            79.61,
+            80.67,
+            80.86,
+            81.65
+          ]
+        },
+        "map": {
+          "mean": 53.96,
+          "std": 2.03,
+          "values": [
+            52.82,
+            54.01,
+            57.42,
+            52.34,
+            53.23
+          ]
+        }
+      },
+      "avg_train_time_sec": 6.77,
+      "avg_peak_mem_mb": 69.03
+    },
+    "R-GCN": {
+      "selected_config": {
+        "lr": 0.001,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 62.915,
+      "runs": [
+        {
+          "micro_f1": 63.38,
+          "macro_f1": 52.86,
+          "subset_acc": 33.62,
+          "hamming_loss": 0.1401,
+          "macro_auc": 82.63,
+          "map": 62.13,
+          "threshold": 0.35,
+          "train_time_sec": 5.65,
+          "peak_mem_mb": 68.49
+        },
+        {
+          "micro_f1": 64.02,
+          "macro_f1": 53.68,
+          "subset_acc": 40.09,
+          "hamming_loss": 0.132,
+          "macro_auc": 79.13,
+          "map": 58.59,
+          "threshold": 0.39,
+          "train_time_sec": 4.91,
+          "peak_mem_mb": 68.49
+        },
+        {
+          "micro_f1": 64.62,
+          "macro_f1": 51.32,
+          "subset_acc": 38.36,
+          "hamming_loss": 0.1304,
+          "macro_auc": 79.99,
+          "map": 60.39,
+          "threshold": 0.37,
+          "train_time_sec": 5.13,
+          "peak_mem_mb": 68.49
+        },
+        {
+          "micro_f1": 61.45,
+          "macro_f1": 46.15,
+          "subset_acc": 37.07,
+          "hamming_loss": 0.1379,
+          "macro_auc": 82.52,
+          "map": 58.06,
+          "threshold": 0.41,
+          "train_time_sec": 5.54,
+          "peak_mem_mb": 68.49
+        },
+        {
+          "micro_f1": 63.48,
+          "macro_f1": 51.45,
+          "subset_acc": 37.5,
+          "hamming_loss": 0.1358,
+          "macro_auc": 81.75,
+          "map": 58.7,
+          "threshold": 0.39,
+          "train_time_sec": 3.64,
+          "peak_mem_mb": 68.49
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.39,
+          "std": 1.19,
+          "values": [
+            63.38,
+            64.02,
+            64.62,
+            61.45,
+            63.48
+          ]
+        },
+        "macro_f1": {
+          "mean": 51.09,
+          "std": 2.93,
+          "values": [
+            52.86,
+            53.68,
+            51.32,
+            46.15,
+            51.45
+          ]
+        },
+        "subset_acc": {
+          "mean": 37.33,
+          "std": 2.37,
+          "values": [
+            33.62,
+            40.09,
+            38.36,
+            37.07,
+            37.5
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1352,
+          "std": 0.004,
+          "values": [
+            0.1401,
+            0.132,
+            0.1304,
+            0.1379,
+            0.1358
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.2,
+          "std": 1.57,
+          "values": [
+            82.63,
+            79.13,
+            79.99,
+            82.52,
+            81.75
+          ]
+        },
+        "map": {
+          "mean": 59.57,
+          "std": 1.68,
+          "values": [
+            62.13,
+            58.59,
+            60.39,
+            58.06,
+            58.7
+          ]
+        }
+      },
+      "avg_train_time_sec": 4.97,
+      "avg_peak_mem_mb": 68.49
+    },
+    "HAN": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.3,
+      "runs": [
+        {
+          "micro_f1": 63.98,
+          "macro_f1": 54.39,
+          "subset_acc": 29.31,
+          "hamming_loss": 0.1395,
+          "macro_auc": 82.8,
+          "map": 62.39,
+          "threshold": 0.31,
+          "train_time_sec": 4.83,
+          "peak_mem_mb": 119.87
+        },
+        {
+          "micro_f1": 63.22,
+          "macro_f1": 54.76,
+          "subset_acc": 37.93,
+          "hamming_loss": 0.1379,
+          "macro_auc": 80.67,
+          "map": 59.35,
+          "threshold": 0.37,
+          "train_time_sec": 7.13,
+          "peak_mem_mb": 119.87
+        },
+        {
+          "micro_f1": 62.87,
+          "macro_f1": 50.4,
+          "subset_acc": 34.91,
+          "hamming_loss": 0.1369,
+          "macro_auc": 81.12,
+          "map": 59.76,
+          "threshold": 0.33,
+          "train_time_sec": 4.86,
+          "peak_mem_mb": 119.87
+        },
+        {
+          "micro_f1": 62.5,
+          "macro_f1": 48.86,
+          "subset_acc": 40.09,
+          "hamming_loss": 0.1293,
+          "macro_auc": 84.46,
+          "map": 59.86,
+          "threshold": 0.43,
+          "train_time_sec": 5.57,
+          "peak_mem_mb": 119.87
+        },
+        {
+          "micro_f1": 64.49,
+          "macro_f1": 53.85,
+          "subset_acc": 36.21,
+          "hamming_loss": 0.1347,
+          "macro_auc": 83.57,
+          "map": 61.28,
+          "threshold": 0.37,
+          "train_time_sec": 8.0,
+          "peak_mem_mb": 119.87
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.41,
+          "std": 0.81,
+          "values": [
+            63.98,
+            63.22,
+            62.87,
+            62.5,
+            64.49
+          ]
+        },
+        "macro_f1": {
+          "mean": 52.45,
+          "std": 2.65,
+          "values": [
+            54.39,
+            54.76,
+            50.4,
+            48.86,
+            53.85
+          ]
+        },
+        "subset_acc": {
+          "mean": 35.69,
+          "std": 4.06,
+          "values": [
+            29.31,
+            37.93,
+            34.91,
+            40.09,
+            36.21
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1357,
+          "std": 0.004,
+          "values": [
+            0.1395,
+            0.1379,
+            0.1369,
+            0.1293,
+            0.1347
+          ]
+        },
+        "macro_auc": {
+          "mean": 82.52,
+          "std": 1.61,
+          "values": [
+            82.8,
+            80.67,
+            81.12,
+            84.46,
+            83.57
+          ]
+        },
+        "map": {
+          "mean": 60.53,
+          "std": 1.27,
+          "values": [
+            62.39,
+            59.35,
+            59.76,
+            59.86,
+            61.28
+          ]
+        }
+      },
+      "avg_train_time_sec": 6.08,
+      "avg_peak_mem_mb": 119.87
+    },
+    "Simple-HGN": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.35,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 60.39,
+      "runs": [
+        {
+          "micro_f1": 59.57,
+          "macro_f1": 48.76,
+          "subset_acc": 32.76,
+          "hamming_loss": 0.1536,
+          "macro_auc": 78.64,
+          "map": 50.88,
+          "threshold": 0.35,
+          "train_time_sec": 12.92,
+          "peak_mem_mb": 656.89
+        },
+        {
+          "micro_f1": 59.21,
+          "macro_f1": 46.51,
+          "subset_acc": 35.34,
+          "hamming_loss": 0.1455,
+          "macro_auc": 77.17,
+          "map": 53.82,
+          "threshold": 0.35,
+          "train_time_sec": 12.45,
+          "peak_mem_mb": 656.89
+        },
+        {
+          "micro_f1": 59.67,
+          "macro_f1": 48.89,
+          "subset_acc": 31.03,
+          "hamming_loss": 0.1573,
+          "macro_auc": 74.73,
+          "map": 53.54,
+          "threshold": 0.31,
+          "train_time_sec": 12.99,
+          "peak_mem_mb": 656.89
+        },
+        {
+          "micro_f1": 57.22,
+          "macro_f1": 43.28,
+          "subset_acc": 29.74,
+          "hamming_loss": 0.1611,
+          "macro_auc": 77.64,
+          "map": 50.06,
+          "threshold": 0.37,
+          "train_time_sec": 11.86,
+          "peak_mem_mb": 656.89
+        },
+        {
+          "micro_f1": 61.34,
+          "macro_f1": 46.99,
+          "subset_acc": 34.91,
+          "hamming_loss": 0.146,
+          "macro_auc": 78.1,
+          "map": 50.03,
+          "threshold": 0.33,
+          "train_time_sec": 12.97,
+          "peak_mem_mb": 656.89
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 59.4,
+          "std": 1.47,
+          "values": [
+            59.57,
+            59.21,
+            59.67,
+            57.22,
+            61.34
+          ]
+        },
+        "macro_f1": {
+          "mean": 46.89,
+          "std": 2.27,
+          "values": [
+            48.76,
+            46.51,
+            48.89,
+            43.28,
+            46.99
+          ]
+        },
+        "subset_acc": {
+          "mean": 32.76,
+          "std": 2.42,
+          "values": [
+            32.76,
+            35.34,
+            31.03,
+            29.74,
+            34.91
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1527,
+          "std": 0.0069,
+          "values": [
+            0.1536,
+            0.1455,
+            0.1573,
+            0.1611,
+            0.146
+          ]
+        },
+        "macro_auc": {
+          "mean": 77.26,
+          "std": 1.51,
+          "values": [
+            78.64,
+            77.17,
+            74.73,
+            77.64,
+            78.1
+          ]
+        },
+        "map": {
+          "mean": 51.67,
+          "std": 1.87,
+          "values": [
+            50.88,
+            53.82,
+            53.54,
+            50.06,
+            50.03
+          ]
+        }
+      },
+      "avg_train_time_sec": 12.64,
+      "avg_peak_mem_mb": 656.89
+    },
+    "HGT": {
+      "selected_config": {
+        "lr": 0.0025,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.65,
+      "runs": [
+        {
+          "micro_f1": 66.33,
+          "macro_f1": 58.29,
+          "subset_acc": 32.76,
+          "hamming_loss": 0.1428,
+          "macro_auc": 84.08,
+          "map": 63.7,
+          "threshold": 0.25,
+          "train_time_sec": 7.01,
+          "peak_mem_mb": 938.36
+        },
+        {
+          "micro_f1": 65.0,
+          "macro_f1": 54.54,
+          "subset_acc": 43.97,
+          "hamming_loss": 0.1282,
+          "macro_auc": 81.98,
+          "map": 58.74,
+          "threshold": 0.43,
+          "train_time_sec": 7.02,
+          "peak_mem_mb": 938.36
+        },
+        {
+          "micro_f1": 66.29,
+          "macro_f1": 56.94,
+          "subset_acc": 35.34,
+          "hamming_loss": 0.1288,
+          "macro_auc": 82.56,
+          "map": 61.31,
+          "threshold": 0.31,
+          "train_time_sec": 6.23,
+          "peak_mem_mb": 938.36
+        },
+        {
+          "micro_f1": 63.73,
+          "macro_f1": 53.12,
+          "subset_acc": 37.5,
+          "hamming_loss": 0.1374,
+          "macro_auc": 84.35,
+          "map": 61.86,
+          "threshold": 0.33,
+          "train_time_sec": 6.25,
+          "peak_mem_mb": 938.36
+        },
+        {
+          "micro_f1": 66.11,
+          "macro_f1": 56.88,
+          "subset_acc": 37.5,
+          "hamming_loss": 0.1304,
+          "macro_auc": 83.01,
+          "map": 60.46,
+          "threshold": 0.33,
+          "train_time_sec": 7.61,
+          "peak_mem_mb": 938.36
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 65.49,
+          "std": 1.13,
+          "values": [
+            66.33,
+            65.0,
+            66.29,
+            63.73,
+            66.11
+          ]
+        },
+        "macro_f1": {
+          "mean": 55.95,
+          "std": 2.08,
+          "values": [
+            58.29,
+            54.54,
+            56.94,
+            53.12,
+            56.88
+          ]
+        },
+        "subset_acc": {
+          "mean": 37.41,
+          "std": 4.15,
+          "values": [
+            32.76,
+            43.97,
+            35.34,
+            37.5,
+            37.5
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1335,
+          "std": 0.0064,
+          "values": [
+            0.1428,
+            0.1282,
+            0.1288,
+            0.1374,
+            0.1304
+          ]
+        },
+        "macro_auc": {
+          "mean": 83.2,
+          "std": 1.0,
+          "values": [
+            84.08,
+            81.98,
+            82.56,
+            84.35,
+            83.01
+          ]
+        },
+        "map": {
+          "mean": 61.21,
+          "std": 1.82,
+          "values": [
+            63.7,
+            58.74,
+            61.31,
+            61.86,
+            60.46
+          ]
+        }
+      },
+      "avg_train_time_sec": 6.82,
+      "avg_peak_mem_mb": 938.36
+    },
+    "HINormer": {
+      "selected_config": {
+        "lr": 0.001,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.815,
+      "runs": [
+        {
+          "micro_f1": 64.03,
+          "macro_f1": 53.76,
+          "subset_acc": 30.6,
+          "hamming_loss": 0.1471,
+          "macro_auc": 83.47,
+          "map": 62.96,
+          "threshold": 0.29,
+          "train_time_sec": 1.71,
+          "peak_mem_mb": 66.85
+        },
+        {
+          "micro_f1": 63.2,
+          "macro_f1": 52.86,
+          "subset_acc": 37.93,
+          "hamming_loss": 0.1336,
+          "macro_auc": 79.64,
+          "map": 58.12,
+          "threshold": 0.39,
+          "train_time_sec": 1.99,
+          "peak_mem_mb": 66.85
+        },
+        {
+          "micro_f1": 64.82,
+          "macro_f1": 53.72,
+          "subset_acc": 35.78,
+          "hamming_loss": 0.1298,
+          "macro_auc": 79.97,
+          "map": 60.67,
+          "threshold": 0.37,
+          "train_time_sec": 1.72,
+          "peak_mem_mb": 66.85
+        },
+        {
+          "micro_f1": 61.74,
+          "macro_f1": 48.92,
+          "subset_acc": 35.34,
+          "hamming_loss": 0.1395,
+          "macro_auc": 83.11,
+          "map": 59.61,
+          "threshold": 0.37,
+          "train_time_sec": 1.74,
+          "peak_mem_mb": 66.85
+        },
+        {
+          "micro_f1": 63.51,
+          "macro_f1": 53.62,
+          "subset_acc": 37.07,
+          "hamming_loss": 0.1412,
+          "macro_auc": 80.73,
+          "map": 58.69,
+          "threshold": 0.33,
+          "train_time_sec": 2.66,
+          "peak_mem_mb": 66.85
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.46,
+          "std": 1.14,
+          "values": [
+            64.03,
+            63.2,
+            64.82,
+            61.74,
+            63.51
+          ]
+        },
+        "macro_f1": {
+          "mean": 52.58,
+          "std": 2.08,
+          "values": [
+            53.76,
+            52.86,
+            53.72,
+            48.92,
+            53.62
+          ]
+        },
+        "subset_acc": {
+          "mean": 35.34,
+          "std": 2.84,
+          "values": [
+            30.6,
+            37.93,
+            35.78,
+            35.34,
+            37.07
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1382,
+          "std": 0.0067,
+          "values": [
+            0.1471,
+            0.1336,
+            0.1298,
+            0.1395,
+            0.1412
+          ]
+        },
+        "macro_auc": {
+          "mean": 81.38,
+          "std": 1.79,
+          "values": [
+            83.47,
+            79.64,
+            79.97,
+            83.11,
+            80.73
+          ]
+        },
+        "map": {
+          "mean": 60.01,
+          "std": 1.91,
+          "values": [
+            62.96,
+            58.12,
+            60.67,
+            59.61,
+            58.69
+          ]
+        }
+      },
+      "avg_train_time_sec": 1.96,
+      "avg_peak_mem_mb": 66.85
+    },
+    "SGFormer": {
+      "selected_config": {
+        "lr": 0.01,
+        "dropout": 0.1,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.18,
+      "runs": [
+        {
+          "micro_f1": 62.48,
+          "macro_f1": 50.59,
+          "subset_acc": 31.47,
+          "hamming_loss": 0.1449,
+          "macro_auc": 79.95,
+          "map": 56.4,
+          "threshold": 0.31,
+          "train_time_sec": 0.9,
+          "peak_mem_mb": 77.47
+        },
+        {
+          "micro_f1": 61.95,
+          "macro_f1": 51.82,
+          "subset_acc": 37.5,
+          "hamming_loss": 0.139,
+          "macro_auc": 79.63,
+          "map": 58.26,
+          "threshold": 0.43,
+          "train_time_sec": 1.28,
+          "peak_mem_mb": 77.47
+        },
+        {
+          "micro_f1": 62.72,
+          "macro_f1": 52.59,
+          "subset_acc": 30.17,
+          "hamming_loss": 0.146,
+          "macro_auc": 77.87,
+          "map": 57.6,
+          "threshold": 0.31,
+          "train_time_sec": 1.16,
+          "peak_mem_mb": 77.47
+        },
+        {
+          "micro_f1": 59.26,
+          "macro_f1": 44.9,
+          "subset_acc": 30.17,
+          "hamming_loss": 0.1541,
+          "macro_auc": 82.67,
+          "map": 57.02,
+          "threshold": 0.35,
+          "train_time_sec": 1.04,
+          "peak_mem_mb": 77.47
+        },
+        {
+          "micro_f1": 62.05,
+          "macro_f1": 54.23,
+          "subset_acc": 31.47,
+          "hamming_loss": 0.1476,
+          "macro_auc": 81.66,
+          "map": 60.11,
+          "threshold": 0.37,
+          "train_time_sec": 1.54,
+          "peak_mem_mb": 77.47
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 61.69,
+          "std": 1.4,
+          "values": [
+            62.48,
+            61.95,
+            62.72,
+            59.26,
+            62.05
+          ]
+        },
+        "macro_f1": {
+          "mean": 50.83,
+          "std": 3.57,
+          "values": [
+            50.59,
+            51.82,
+            52.59,
+            44.9,
+            54.23
+          ]
+        },
+        "subset_acc": {
+          "mean": 32.16,
+          "std": 3.06,
+          "values": [
+            31.47,
+            37.5,
+            30.17,
+            30.17,
+            31.47
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1463,
+          "std": 0.0054,
+          "values": [
+            0.1449,
+            0.139,
+            0.146,
+            0.1541,
+            0.1476
+          ]
+        },
+        "macro_auc": {
+          "mean": 80.36,
+          "std": 1.87,
+          "values": [
+            79.95,
+            79.63,
+            77.87,
+            82.67,
+            81.66
+          ]
+        },
+        "map": {
+          "mean": 57.88,
+          "std": 1.43,
+          "values": [
+            56.4,
+            58.26,
+            57.6,
+            57.02,
+            60.11
+          ]
+        }
+      },
+      "avg_train_time_sec": 1.18,
+      "avg_peak_mem_mb": 77.47
+    },
+    "S2HGFormer": {
+      "selected_config": {
+        "lr": 0.0005,
+        "dropout": 0.25,
+        "hidden_dim": 128
+      },
+      "val_obj_seed0": 64.61,
+      "runs": [
+        {
+          "micro_f1": 66.4,
+          "macro_f1": 60.87,
+          "subset_acc": 35.34,
+          "hamming_loss": 0.1347,
+          "macro_auc": 85.46,
+          "map": 65.29,
+          "threshold": 0.39,
+          "train_time_sec": 10.61,
+          "peak_mem_mb": 378.86
+        },
+        {
+          "micro_f1": 62.63,
+          "macro_f1": 52.26,
+          "subset_acc": 37.93,
+          "hamming_loss": 0.1363,
+          "macro_auc": 80.32,
+          "map": 58.39,
+          "threshold": 0.53,
+          "train_time_sec": 10.63,
+          "peak_mem_mb": 378.86
+        },
+        {
+          "micro_f1": 63.86,
+          "macro_f1": 53.99,
+          "subset_acc": 30.6,
+          "hamming_loss": 0.1433,
+          "macro_auc": 81.39,
+          "map": 61.17,
+          "threshold": 0.35,
+          "train_time_sec": 9.1,
+          "peak_mem_mb": 378.86
+        },
+        {
+          "micro_f1": 63.6,
+          "macro_f1": 53.62,
+          "subset_acc": 37.07,
+          "hamming_loss": 0.1406,
+          "macro_auc": 82.85,
+          "map": 60.02,
+          "threshold": 0.39,
+          "train_time_sec": 7.29,
+          "peak_mem_mb": 378.86
+        },
+        {
+          "micro_f1": 62.0,
+          "macro_f1": 53.16,
+          "subset_acc": 35.78,
+          "hamming_loss": 0.1433,
+          "macro_auc": 82.99,
+          "map": 60.23,
+          "threshold": 0.49,
+          "train_time_sec": 13.3,
+          "peak_mem_mb": 378.86
+        }
+      ],
+      "summary": {
+        "micro_f1": {
+          "mean": 63.7,
+          "std": 1.69,
+          "values": [
+            66.4,
+            62.63,
+            63.86,
+            63.6,
+            62.0
+          ]
+        },
+        "macro_f1": {
+          "mean": 54.78,
+          "std": 3.47,
+          "values": [
+            60.87,
+            52.26,
+            53.99,
+            53.62,
+            53.16
+          ]
+        },
+        "subset_acc": {
+          "mean": 35.34,
+          "std": 2.84,
+          "values": [
+            35.34,
+            37.93,
+            30.6,
+            37.07,
+            35.78
+          ]
+        },
+        "hamming_loss": {
+          "mean": 0.1396,
+          "std": 0.004,
+          "values": [
+            0.1347,
+            0.1363,
+            0.1433,
+            0.1406,
+            0.1433
+          ]
+        },
+        "macro_auc": {
+          "mean": 82.6,
+          "std": 1.94,
+          "values": [
+            85.46,
+            80.32,
+            81.39,
+            82.85,
+            82.99
+          ]
+        },
+        "map": {
+          "mean": 61.02,
+          "std": 2.59,
+          "values": [
+            65.29,
+            58.39,
+            61.17,
+            60.02,
+            60.23
+          ]
+        }
+      },
+      "avg_train_time_sec": 10.19,
+      "avg_peak_mem_mb": 378.86
+    },
+    "significance_vs_best_baseline": {
+      "best_baseline": "HGT",
+      "gain_micro_f1": -1.79,
+      "t_stat": -2.2836,
+      "p_value": 0.08445165714262656
+    }
+  }
+}

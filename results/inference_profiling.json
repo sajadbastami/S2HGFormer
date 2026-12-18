@@ -1,0 +1,68 @@
+{
+  "Amazon": {
+    "num_test_nodes": 414,
+    "s2hgformer_params": 465843,
+    "s2hgformer_params_m": 0.466,
+    "hgt_params": 448170,
+    "hgt_params_m": 0.448,
+    "test_inf_ms_mean": 21.45,
+    "test_inf_ms_std": 1.83,
+    "latency_ms_per_1k_nodes": 51.8,
+    "inf_peak_vram_mb": 214.3
+  },
+  "Douban Movie": {
+    "num_test_nodes": 1901,
+    "s2hgformer_params": 493339,
+    "s2hgformer_params_m": 0.493,
+    "hgt_params": 600140,
+    "hgt_params_m": 0.6,
+    "test_inf_ms_mean": 89.85,
+    "test_inf_ms_std": 4.03,
+    "latency_ms_per_1k_nodes": 47.26,
+    "inf_peak_vram_mb": 425.6
+  },
+  "IMDB": {
+    "num_test_nodes": 687,
+    "s2hgformer_params": 533613,
+    "s2hgformer_params_m": 0.534,
+    "hgt_params": 646853,
+    "hgt_params_m": 0.647,
+    "test_inf_ms_mean": 32.93,
+    "test_inf_ms_std": 0.67,
+    "latency_ms_per_1k_nodes": 47.93,
+    "inf_peak_vram_mb": 287.6
+  },
+  "LastFM": {
+    "num_test_nodes": 934,
+    "s2hgformer_params": 448913,
+    "s2hgformer_params_m": 0.449,
+    "hgt_params": 300076,
+    "hgt_params_m": 0.3,
+    "test_inf_ms_mean": 41.06,
+    "test_inf_ms_std": 1.0,
+    "latency_ms_per_1k_nodes": 43.96,
+    "inf_peak_vram_mb": 277.6
+  },
+  "Movielens": {
+    "num_test_nodes": 232,
+    "s2hgformer_params": 448913,
+    "s2hgformer_params_m": 0.449,
+    "hgt_params": 300076,
+    "hgt_params_m": 0.3,
+    "test_inf_ms_mean": 10.54,
+    "test_inf_ms_std": 0.48,
+    "latency_ms_per_1k_nodes": 45.41,
+    "inf_peak_vram_mb": 169.1
+  },
+  "Yelp": {
+    "num_test_nodes": 745,
+    "s2hgformer_params": 470284,
+    "s2hgformer_params_m": 0.47,
+    "hgt_params": 321564,
+    "hgt_params_m": 0.322,
+    "test_inf_ms_mean": 31.41,
+    "test_inf_ms_std": 1.16,
+    "latency_ms_per_1k_nodes": 42.16,
+    "inf_peak_vram_mb": 296.0
+  }
+}

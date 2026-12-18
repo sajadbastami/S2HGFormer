@@ -1,0 +1,764 @@
+{
+  "Amazon": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 95.63,
+        "macro_f1": 68.51,
+        "macro_auc": 83.03
+      },
+      "0.1": {
+        "micro_f1": 96.1,
+        "macro_f1": 70.4,
+        "macro_auc": 80.98
+      },
+      "0.25": {
+        "micro_f1": 96.45,
+        "macro_f1": 69.03,
+        "macro_auc": 91.46
+      },
+      "0.35": {
+        "micro_f1": 96.76,
+        "macro_f1": 70.37,
+        "macro_auc": 89.94
+      },
+      "0.5": {
+        "micro_f1": 96.36,
+        "macro_f1": 69.35,
+        "macro_auc": 89.0
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 95.34,
+        "macro_f1": 72.91,
+        "macro_auc": 83.41
+      },
+      "64": {
+        "micro_f1": 96.75,
+        "macro_f1": 70.78,
+        "macro_auc": 92.25
+      },
+      "128": {
+        "micro_f1": 96.45,
+        "macro_f1": 69.03,
+        "macro_auc": 91.46
+      },
+      "256": {
+        "micro_f1": 96.3,
+        "macro_f1": 69.35,
+        "macro_auc": 86.99
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 96.18,
+        "macro_f1": 75.01,
+        "macro_auc": 90.39
+      },
+      "0.001": {
+        "micro_f1": 96.68,
+        "macro_f1": 70.22,
+        "macro_auc": 92.6
+      },
+      "0.0025": {
+        "micro_f1": 95.28,
+        "macro_f1": 72.38,
+        "macro_auc": 84.94
+      },
+      "0.005": {
+        "micro_f1": 96.27,
+        "macro_f1": 73.92,
+        "macro_auc": 82.92
+      },
+      "0.01": {
+        "micro_f1": 96.05,
+        "macro_f1": 76.36,
+        "macro_auc": 87.71
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 96.66,
+        "macro_f1": 70.2,
+        "macro_auc": 91.12
+      },
+      "0.1": {
+        "micro_f1": 96.74,
+        "macro_f1": 69.8,
+        "macro_auc": 92.19
+      },
+      "0.25": {
+        "micro_f1": 96.52,
+        "macro_f1": 69.29,
+        "macro_auc": 91.43
+      },
+      "0.4": {
+        "micro_f1": 96.42,
+        "macro_f1": 69.23,
+        "macro_auc": 91.68
+      },
+      "0.6": {
+        "micro_f1": 95.37,
+        "macro_f1": 73.09,
+        "macro_auc": 79.83
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 96.08,
+        "macro_f1": 68.97,
+        "macro_auc": 91.19
+      },
+      "16": {
+        "micro_f1": 96.48,
+        "macro_f1": 69.7,
+        "macro_auc": 91.31
+      },
+      "32": {
+        "micro_f1": 96.39,
+        "macro_f1": 68.99,
+        "macro_auc": 91.45
+      },
+      "48": {
+        "micro_f1": 96.45,
+        "macro_f1": 69.83,
+        "macro_auc": 91.85
+      }
+    }
+  },
+  "Douban Movie": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 52.21,
+        "macro_f1": 22.56,
+        "macro_auc": 79.68
+      },
+      "0.1": {
+        "micro_f1": 52.3,
+        "macro_f1": 25.21,
+        "macro_auc": 78.98
+      },
+      "0.25": {
+        "micro_f1": 51.43,
+        "macro_f1": 23.96,
+        "macro_auc": 80.12
+      },
+      "0.35": {
+        "micro_f1": 53.25,
+        "macro_f1": 28.79,
+        "macro_auc": 80.17
+      },
+      "0.5": {
+        "micro_f1": 51.84,
+        "macro_f1": 29.95,
+        "macro_auc": 80.87
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 53.4,
+        "macro_f1": 27.09,
+        "macro_auc": 81.14
+      },
+      "64": {
+        "micro_f1": 53.18,
+        "macro_f1": 27.21,
+        "macro_auc": 80.49
+      },
+      "128": {
+        "micro_f1": 51.91,
+        "macro_f1": 24.25,
+        "macro_auc": 80.41
+      },
+      "256": {
+        "micro_f1": 51.44,
+        "macro_f1": 26.85,
+        "macro_auc": 79.57
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 52.58,
+        "macro_f1": 29.14,
+        "macro_auc": 81.05
+      },
+      "0.001": {
+        "micro_f1": 52.55,
+        "macro_f1": 27.4,
+        "macro_auc": 80.89
+      },
+      "0.0025": {
+        "micro_f1": 52.85,
+        "macro_f1": 27.79,
+        "macro_auc": 80.62
+      },
+      "0.005": {
+        "micro_f1": 51.55,
+        "macro_f1": 26.78,
+        "macro_auc": 79.98
+      },
+      "0.01": {
+        "micro_f1": 48.65,
+        "macro_f1": 18.93,
+        "macro_auc": 76.49
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 52.01,
+        "macro_f1": 26.82,
+        "macro_auc": 80.22
+      },
+      "0.1": {
+        "micro_f1": 52.46,
+        "macro_f1": 29.18,
+        "macro_auc": 78.66
+      },
+      "0.25": {
+        "micro_f1": 52.28,
+        "macro_f1": 26.18,
+        "macro_auc": 80.11
+      },
+      "0.4": {
+        "micro_f1": 52.19,
+        "macro_f1": 27.43,
+        "macro_auc": 80.19
+      },
+      "0.6": {
+        "micro_f1": 51.57,
+        "macro_f1": 22.31,
+        "macro_auc": 80.19
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 51.99,
+        "macro_f1": 27.51,
+        "macro_auc": 79.08
+      },
+      "16": {
+        "micro_f1": 52.39,
+        "macro_f1": 27.58,
+        "macro_auc": 79.24
+      },
+      "32": {
+        "micro_f1": 52.67,
+        "macro_f1": 26.66,
+        "macro_auc": 80.16
+      },
+      "48": {
+        "micro_f1": 52.97,
+        "macro_f1": 30.0,
+        "macro_auc": 80.78
+      }
+    }
+  },
+  "IMDB": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 71.81,
+        "macro_f1": 68.73,
+        "macro_auc": 85.23
+      },
+      "0.1": {
+        "micro_f1": 71.69,
+        "macro_f1": 69.11,
+        "macro_auc": 85.8
+      },
+      "0.25": {
+        "micro_f1": 72.28,
+        "macro_f1": 69.58,
+        "macro_auc": 85.88
+      },
+      "0.35": {
+        "micro_f1": 71.61,
+        "macro_f1": 68.88,
+        "macro_auc": 85.7
+      },
+      "0.5": {
+        "micro_f1": 71.92,
+        "macro_f1": 69.2,
+        "macro_auc": 85.36
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 71.82,
+        "macro_f1": 69.22,
+        "macro_auc": 85.36
+      },
+      "64": {
+        "micro_f1": 72.62,
+        "macro_f1": 69.73,
+        "macro_auc": 86.06
+      },
+      "128": {
+        "micro_f1": 72.15,
+        "macro_f1": 69.45,
+        "macro_auc": 85.88
+      },
+      "256": {
+        "micro_f1": 71.31,
+        "macro_f1": 68.3,
+        "macro_auc": 85.54
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 72.01,
+        "macro_f1": 69.0,
+        "macro_auc": 85.91
+      },
+      "0.001": {
+        "micro_f1": 72.38,
+        "macro_f1": 69.64,
+        "macro_auc": 86.08
+      },
+      "0.0025": {
+        "micro_f1": 72.37,
+        "macro_f1": 69.65,
+        "macro_auc": 85.88
+      },
+      "0.005": {
+        "micro_f1": 70.39,
+        "macro_f1": 66.82,
+        "macro_auc": 84.52
+      },
+      "0.01": {
+        "micro_f1": 70.22,
+        "macro_f1": 67.87,
+        "macro_auc": 84.62
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 71.88,
+        "macro_f1": 68.77,
+        "macro_auc": 85.77
+      },
+      "0.1": {
+        "micro_f1": 72.22,
+        "macro_f1": 69.37,
+        "macro_auc": 85.82
+      },
+      "0.25": {
+        "micro_f1": 71.99,
+        "macro_f1": 69.43,
+        "macro_auc": 85.88
+      },
+      "0.4": {
+        "micro_f1": 71.79,
+        "macro_f1": 69.34,
+        "macro_auc": 85.85
+      },
+      "0.6": {
+        "micro_f1": 72.42,
+        "macro_f1": 69.75,
+        "macro_auc": 85.81
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 71.95,
+        "macro_f1": 69.31,
+        "macro_auc": 85.84
+      },
+      "16": {
+        "micro_f1": 71.55,
+        "macro_f1": 68.52,
+        "macro_auc": 85.29
+      },
+      "32": {
+        "micro_f1": 72.29,
+        "macro_f1": 69.6,
+        "macro_auc": 85.88
+      },
+      "48": {
+        "micro_f1": 70.28,
+        "macro_f1": 68.33,
+        "macro_auc": 85.64
+      }
+    }
+  },
+  "LastFM": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 61.74,
+        "macro_f1": 60.11,
+        "macro_auc": 83.68
+      },
+      "0.1": {
+        "micro_f1": 61.36,
+        "macro_f1": 59.46,
+        "macro_auc": 82.95
+      },
+      "0.25": {
+        "micro_f1": 62.32,
+        "macro_f1": 60.56,
+        "macro_auc": 83.54
+      },
+      "0.35": {
+        "micro_f1": 61.83,
+        "macro_f1": 59.76,
+        "macro_auc": 83.41
+      },
+      "0.5": {
+        "micro_f1": 62.69,
+        "macro_f1": 61.36,
+        "macro_auc": 83.56
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 61.65,
+        "macro_f1": 59.68,
+        "macro_auc": 82.97
+      },
+      "64": {
+        "micro_f1": 61.66,
+        "macro_f1": 60.31,
+        "macro_auc": 82.82
+      },
+      "128": {
+        "micro_f1": 62.35,
+        "macro_f1": 60.58,
+        "macro_auc": 83.54
+      },
+      "256": {
+        "micro_f1": 62.11,
+        "macro_f1": 60.41,
+        "macro_auc": 83.5
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 63.42,
+        "macro_f1": 61.96,
+        "macro_auc": 83.79
+      },
+      "0.001": {
+        "micro_f1": 62.34,
+        "macro_f1": 60.57,
+        "macro_auc": 83.65
+      },
+      "0.0025": {
+        "micro_f1": 62.34,
+        "macro_f1": 60.53,
+        "macro_auc": 83.54
+      },
+      "0.005": {
+        "micro_f1": 60.73,
+        "macro_f1": 59.16,
+        "macro_auc": 83.29
+      },
+      "0.01": {
+        "micro_f1": 62.23,
+        "macro_f1": 60.41,
+        "macro_auc": 83.52
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 61.78,
+        "macro_f1": 59.4,
+        "macro_auc": 83.19
+      },
+      "0.1": {
+        "micro_f1": 62.5,
+        "macro_f1": 60.72,
+        "macro_auc": 83.55
+      },
+      "0.25": {
+        "micro_f1": 62.39,
+        "macro_f1": 60.64,
+        "macro_auc": 83.54
+      },
+      "0.4": {
+        "micro_f1": 62.08,
+        "macro_f1": 60.33,
+        "macro_auc": 83.55
+      },
+      "0.6": {
+        "micro_f1": 62.18,
+        "macro_f1": 60.43,
+        "macro_auc": 83.55
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 62.51,
+        "macro_f1": 60.99,
+        "macro_auc": 83.49
+      },
+      "16": {
+        "micro_f1": 62.84,
+        "macro_f1": 61.24,
+        "macro_auc": 83.65
+      },
+      "32": {
+        "micro_f1": 62.37,
+        "macro_f1": 60.58,
+        "macro_auc": 83.53
+      },
+      "48": {
+        "micro_f1": 62.42,
+        "macro_f1": 60.77,
+        "macro_auc": 83.05
+      }
+    }
+  },
+  "Movielens": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 63.96,
+        "macro_f1": 56.98,
+        "macro_auc": 82.46
+      },
+      "0.1": {
+        "micro_f1": 65.87,
+        "macro_f1": 58.82,
+        "macro_auc": 83.31
+      },
+      "0.25": {
+        "micro_f1": 65.57,
+        "macro_f1": 57.9,
+        "macro_auc": 82.88
+      },
+      "0.35": {
+        "micro_f1": 64.24,
+        "macro_f1": 57.4,
+        "macro_auc": 82.99
+      },
+      "0.5": {
+        "micro_f1": 64.2,
+        "macro_f1": 52.38,
+        "macro_auc": 84.31
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 63.65,
+        "macro_f1": 55.51,
+        "macro_auc": 81.61
+      },
+      "64": {
+        "micro_f1": 62.77,
+        "macro_f1": 55.56,
+        "macro_auc": 82.83
+      },
+      "128": {
+        "micro_f1": 65.48,
+        "macro_f1": 57.8,
+        "macro_auc": 82.88
+      },
+      "256": {
+        "micro_f1": 63.35,
+        "macro_f1": 56.99,
+        "macro_auc": 82.52
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 66.49,
+        "macro_f1": 60.92,
+        "macro_auc": 85.47
+      },
+      "0.001": {
+        "micro_f1": 63.82,
+        "macro_f1": 54.42,
+        "macro_auc": 84.96
+      },
+      "0.0025": {
+        "micro_f1": 65.48,
+        "macro_f1": 57.8,
+        "macro_auc": 82.88
+      },
+      "0.005": {
+        "micro_f1": 62.72,
+        "macro_f1": 56.37,
+        "macro_auc": 81.98
+      },
+      "0.01": {
+        "micro_f1": 63.17,
+        "macro_f1": 52.12,
+        "macro_auc": 82.22
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 64.6,
+        "macro_f1": 57.62,
+        "macro_auc": 83.89
+      },
+      "0.1": {
+        "micro_f1": 65.77,
+        "macro_f1": 57.77,
+        "macro_auc": 82.89
+      },
+      "0.25": {
+        "micro_f1": 65.48,
+        "macro_f1": 57.8,
+        "macro_auc": 82.9
+      },
+      "0.4": {
+        "micro_f1": 65.13,
+        "macro_f1": 57.8,
+        "macro_auc": 82.82
+      },
+      "0.6": {
+        "micro_f1": 65.11,
+        "macro_f1": 58.03,
+        "macro_auc": 82.83
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 63.64,
+        "macro_f1": 56.36,
+        "macro_auc": 83.97
+      },
+      "16": {
+        "micro_f1": 63.06,
+        "macro_f1": 54.69,
+        "macro_auc": 83.48
+      },
+      "32": {
+        "micro_f1": 65.48,
+        "macro_f1": 57.8,
+        "macro_auc": 82.88
+      },
+      "48": {
+        "micro_f1": 64.31,
+        "macro_f1": 54.42,
+        "macro_auc": 84.47
+      }
+    }
+  },
+  "Yelp": {
+    "dropout": {
+      "0.0": {
+        "micro_f1": 53.77,
+        "macro_f1": 24.61,
+        "macro_auc": 62.66
+      },
+      "0.1": {
+        "micro_f1": 54.79,
+        "macro_f1": 18.35,
+        "macro_auc": 64.55
+      },
+      "0.25": {
+        "micro_f1": 54.61,
+        "macro_f1": 23.4,
+        "macro_auc": 64.33
+      },
+      "0.35": {
+        "micro_f1": 54.13,
+        "macro_f1": 27.5,
+        "macro_auc": 64.54
+      },
+      "0.5": {
+        "micro_f1": 54.06,
+        "macro_f1": 28.61,
+        "macro_auc": 65.02
+      }
+    },
+    "hidden_dim": {
+      "32": {
+        "micro_f1": 54.19,
+        "macro_f1": 21.44,
+        "macro_auc": 63.98
+      },
+      "64": {
+        "micro_f1": 55.05,
+        "macro_f1": 19.49,
+        "macro_auc": 64.59
+      },
+      "128": {
+        "micro_f1": 54.51,
+        "macro_f1": 21.57,
+        "macro_auc": 63.16
+      },
+      "256": {
+        "micro_f1": 55.37,
+        "macro_f1": 23.09,
+        "macro_auc": 65.52
+      }
+    },
+    "lr": {
+      "0.0005": {
+        "micro_f1": 53.43,
+        "macro_f1": 20.55,
+        "macro_auc": 63.29
+      },
+      "0.001": {
+        "micro_f1": 53.82,
+        "macro_f1": 21.0,
+        "macro_auc": 62.89
+      },
+      "0.0025": {
+        "micro_f1": 54.48,
+        "macro_f1": 22.58,
+        "macro_auc": 63.61
+      },
+      "0.005": {
+        "micro_f1": 55.03,
+        "macro_f1": 24.51,
+        "macro_auc": 65.38
+      },
+      "0.01": {
+        "micro_f1": 55.7,
+        "macro_f1": 24.25,
+        "macro_auc": 65.45
+      }
+    },
+    "alpha_ppmi": {
+      "0.0": {
+        "micro_f1": 54.46,
+        "macro_f1": 24.27,
+        "macro_auc": 64.31
+      },
+      "0.1": {
+        "micro_f1": 54.63,
+        "macro_f1": 14.86,
+        "macro_auc": 63.81
+      },
+      "0.25": {
+        "micro_f1": 54.65,
+        "macro_f1": 23.44,
+        "macro_auc": 64.21
+      },
+      "0.4": {
+        "micro_f1": 54.71,
+        "macro_f1": 26.11,
+        "macro_auc": 63.88
+      },
+      "0.6": {
+        "micro_f1": 54.57,
+        "macro_f1": 24.54,
+        "macro_auc": 64.39
+      }
+    },
+    "budget_b": {
+      "8": {
+        "micro_f1": 53.75,
+        "macro_f1": 14.62,
+        "macro_auc": 58.83
+      },
+      "16": {
+        "micro_f1": 53.94,
+        "macro_f1": 10.78,
+        "macro_auc": 58.86
+      },
+      "32": {
+        "micro_f1": 54.79,
+        "macro_f1": 23.06,
+        "macro_auc": 63.6
+      },
+      "48": {
+        "micro_f1": 54.82,
+        "macro_f1": 21.57,
+        "macro_auc": 64.71
+      }
+    }
+  }
+}
